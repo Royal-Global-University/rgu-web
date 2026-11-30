@@ -600,6 +600,25 @@
                                             <td>3.</td>
                                             <td>
                                                 <p>
+                                                    <strong style="color: #1b4332;" class="#">Course: Bachelor of Psychology (B.Psy) (as per NCAHP)</strong>
+                                                    <br>
+                                                    <a href="{{ route('/program-bachelor-of-psychology') }}"
+                                                        class="text-primary"><span style="font-size: 16px;"> Duration:
+                                                            4 years |
+                                                            Admission Fee: 60000.00</span></a>
+                                                </p>
+                                            </td>
+                                            <td>1,20,000.00</td>
+                                            <td>61,500.00</td>
+                                            <td><a href="{{ route('/program-bachelor-of-psychology') }}"><button type="button"
+                                                        class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>4.</td>
+                                            <td>
+                                                <p>
                                                     <strong style="color: #1b4332;" class="#">Course: BA(H) - Psychology</strong>
                                                     <br>
                                                     <a href="{{ route('programs-BA-Psychology') }}"
@@ -616,7 +635,7 @@
                                         </tr>
 
                                         <tr>
-                                            <td>4.</td>
+                                            <td>5.</td>
                                             <td>
                                                 <p>
                                                     <strong style="color: #1b4332;" class="#">Course: BA(H) - Applied Psychology</strong>
@@ -636,7 +655,7 @@
                                         </tr>
 
                                         <tr>
-                                            <td>5.</td>
+                                            <td>6.</td>
                                             <td>
                                                 <p>
                                                     <strong style="color: #023e8a;" class="#">B.Sc. Clinical
@@ -656,7 +675,7 @@
                                         </tr>
 
                                         <tr>
-                                            <td>6.</td>
+                                            <td>7.</td>
                                             <td>
                                                 <p>
                                                     <strong style="color: #1b4332;" class="#">Integrated Special and
@@ -5166,7 +5185,7 @@
                                                 <p>
                                                     <strong style="color: #1b4332;" class="#">Course: Bachelor of Psychology (B.Psy) (as per NCAHP)</strong>
                                                     <br>
-                                                    <a href="{{ route('programs-BA-Psychology') }}"
+                                                    <a href="{{ route('/program-bachelor-of-psychology') }}"
                                                         class="text-primary"><span style="font-size: 16px;"> Duration:
                                                             4 years |
                                                             Admission Fee: 60000.00</span></a>
@@ -5174,7 +5193,7 @@
                                             </td>
                                             <td>1,20,000.00</td>
                                             <td>61,500.00</td>
-                                            <td><a href="{{ route('programs-BA-Psychology') }}"><button type="button"
+                                            <td><a href="{{ route('/program-bachelor-of-psychology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
                                         </tr>
