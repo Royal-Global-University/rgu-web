@@ -705,8 +705,49 @@
             <img src="/new-web/assets/index/about/about-web.png" alt="Trailblazer" style="width:100%; height:auto;">
         </picture>
     </section>
-    @include('frontend/components/new-web/media')
 
+    <section class="rgu-news-section">
+        <div class="rgu-news-container">
+
+            <div class="rgu-news-feature">
+                <div class="rgu-news-left animate-fade-up">
+                    <h2 class="rgu-news-title">News and Media</h2>
+                    <div id="dynamicContentWrapper" class="rgu-news-dynamic-content swap-transition">
+                        <div id="newsDate" class="rgu-news-date"></div>
+                        <h3 id="newsTitle" class="rgu-news-headline"></h3>
+                        <p id="newsDesc" class="rgu-news-desc"></p>
+                        <a id="newsLink" href="https://rgu.ac/media-corner" class="rgu-news-read">READ MORE +</a>
+                    </div>
+
+                </div>
+
+                <div class="rgu-news-right animate-slide-right">
+                    <div class="rgu-news-img-wrapper">
+                        <img id="newsImage" class="swap-transition" src="" alt="Featured News Image">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="rgu-news-cards-wrapper animate-fade-up" style="animation-delay: 0.4s;">
+                <div id="newsCardsContainer" class="rgu-news-cards">
+                </div>
+                <div class="rgu-news-controls">
+
+                    <button class="rgu-news-btn rgu-news-prev"><i class="bi bi-arrow-left"></i></button>
+                    <button class="rgu-news-btn rgu-news-next"><i class="bi bi-arrow-right"></i></button>
+
+                    <div class="rgu-news-viewall">
+                        <a href="/media-corner">View all News +</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
     <!-- phd modal  -->
     <div id="phdModal" class="phd-modal-overlay">
@@ -1711,7 +1752,7 @@
 </style>
 
 
- <script>
+<script>
 
 (function () {
 
@@ -1750,7 +1791,7 @@
 </script> --}}
 <!-- ======================= END RGU BULLETIN ======================= -->
 
-    {{-- <section class="rgu-next-events">
+    <section class="rgu-next-events">
 
         <div class="rgu-next-container">
 
@@ -1797,7 +1838,7 @@
 
         </div>
 
-    </section> --}}
+    </section>
 
     <section class="rgu-legacy-section">
         <div class="rgu-legacy-container">
@@ -2186,22 +2227,22 @@
                 //     sub: "Indian Social Work Conference",
                 //     link: "/mobile-assets/pdf/14th Indian Social Work Conference_2026.pdf",
                 // },
-                // {
-                //     day: "18<sup>th</sup>",
-                //     month: "Nov 2026",
-                //     img: "/mobile-assets/ads/summer/bg.png",
-                //     title: "NEIHA",
-                //     sub: "",
-                //     link: "/new-web/assets/ads/NEIHA_new.pdf",
-                // },
-                // {
-                //     day: "26<sup>th</sup>",
-                //     month: "Nov 2026",
-                //     img: "/mobile-assets/ads/summer/bg.png",
-                //     title: "Cryptogamic Diversity, Conservation and Sustainable Utilization",
-                //     sub: "",
-                //     link: "/new-web/assets/ads/Cryptogamic.pdf",
-                // }
+                {
+                    day: "18<sup>th</sup>",
+                    month: "Nov 2026",
+                    img: "/mobile-assets/ads/summer/bg.png",
+                    title: "NEIHA",
+                    sub: "",
+                    link: "/new-web/assets/ads/NEIHA_new.pdf",
+                },
+                {
+                    day: "26<sup>th</sup>",
+                    month: "Nov 2026",
+                    img: "/mobile-assets/ads/summer/bg.png",
+                    title: "Cryptogamic Diversity, Conservation and Sustainable Utilization",
+                    sub: "",
+                    link: "/new-web/assets/ads/Cryptogamic.pdf",
+                }
             ];
 
             const desktopContainer = document.getElementById("desktopEvents");
