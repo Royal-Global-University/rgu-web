@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ProgrammeController;
+use App\Http\Controllers\MediaController;
 
 /*
 |--------------------------------------------------------------------------
@@ -1168,6 +1169,10 @@ Route::get('/programs', function () {
 Route::get('/faculty-performing-arts', function () {
     return view('frontend/school&faculty/faculty-performing-arts');
 })->name('faculty-performing-arts');
+
+Route::get('/program-bachelor-of-psychology', function () {
+    return view('frontend/programmes/program-bachelor-of-psychology');
+})->name('program-bachelor-of-psychology');
 
 Route::get('/programme-bachelor-of-performing-art-theatre', function () {
     return view('frontend/programmes/programme/RSPA/programme-bachelor-of-performing-art-theatre');
@@ -6107,4 +6112,10 @@ Route::get('/api/rgu-schools-programmes', [ProgrammeController::class, 'getSchoo
 
 Route::get('/rgu-programme-details/{slug?}', [ProgrammeController::class, 'details'])->name('rgu-programme-details');
 Route::get('/api/rgu-course-details/{id}', [ProgrammeController::class, 'getCourseDetails'])->name('api.rgu-course-details');
+
+// Media Corner API Routes
+Route::get('/api/media-corner', [MediaController::class, 'getMediaList'])->name('api.media-corner');
+Route::get('/api/media-light/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-light');
+Route::get('/api/website/media-corner', [MediaController::class, 'getMediaList']);
+Route::get('/api/website/media-light/{id}', [MediaController::class, 'getMediaDetails']);
 

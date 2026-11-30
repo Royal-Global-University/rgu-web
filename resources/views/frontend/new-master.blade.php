@@ -56,11 +56,15 @@
 
 <body>
 
-    @include('frontend/components/new-web/header')
+    @if(empty($hideHeader))
+        @include('frontend/components/new-web/header')
+    @endif
 
     @yield('content')
 
-    @include('frontend/components/new-web/footer')
+    @if(empty($hideFooter))
+        @include('frontend/components/new-web/footer')
+    @endif
 
     <!-- Global Search  -->
     <div class="search-modal" id="searchModal">
