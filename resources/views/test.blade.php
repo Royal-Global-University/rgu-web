@@ -33,6 +33,8 @@
             <img src="/new-web/assets/index/about/about-web.png" alt="Trailblazer" style="width:100%; height:auto;">
         </picture>
     </section>
+
+    {{-- News and Media --}}
     @include('frontend/components/new-web/media')
 
 

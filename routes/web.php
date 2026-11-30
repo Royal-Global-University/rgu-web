@@ -3358,6 +3358,10 @@ Route::get('/cisr', function () {
 
 //media-corner
 
+Route::get('/media-corner', function () {
+    return view('/frontend/media-corner/media-corner');
+})->name('media-corner');
+
 Route::get('/heraise-royal-global-universitys-first-theatre-production-spotlights-assams-vanishing-art-form-of-ojapali', function () {
     return view('/frontend/media-corner/2026/nov/news14');
 })->name('heraise-royal-global-universitys-first-theatre-production-spotlights-assams-vanishing-art-form-of-ojapali');
@@ -6113,9 +6117,4 @@ Route::get('/api/rgu-schools-programmes', [ProgrammeController::class, 'getSchoo
 Route::get('/rgu-programme-details/{slug?}', [ProgrammeController::class, 'details'])->name('rgu-programme-details');
 Route::get('/api/rgu-course-details/{id}', [ProgrammeController::class, 'getCourseDetails'])->name('api.rgu-course-details');
 
-// Media Corner API Routes
-Route::get('/api/media-corner', [MediaController::class, 'getMediaList'])->name('api.media-corner');
-Route::get('/api/media-light/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-light');
-Route::get('/api/website/media-corner', [MediaController::class, 'getMediaList']);
-Route::get('/api/website/media-light/{id}', [MediaController::class, 'getMediaDetails']);
 
