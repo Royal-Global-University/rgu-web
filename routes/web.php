@@ -6117,4 +6117,11 @@ Route::get('/api/rgu-schools-programmes', [ProgrammeController::class, 'getSchoo
 Route::get('/rgu-programme-details/{slug?}', [ProgrammeController::class, 'details'])->name('rgu-programme-details');
 Route::get('/api/rgu-course-details/{id}', [ProgrammeController::class, 'getCourseDetails'])->name('api.rgu-course-details');
 
+// Dynamic News & Media
+Route::get('/news-media', [MediaController::class, 'index'])->name('news-media');
+Route::get('/news-media/{slug}', [MediaController::class, 'details'])->name('news-media.details');
+Route::get('/api/media-corner', [MediaController::class, 'getMediaList'])->name('api.media-corner');
+Route::get('/api/media-corner/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-corner.details');
+Route::get('/api/media-light/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-light');
+
 

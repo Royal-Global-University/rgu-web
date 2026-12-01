@@ -35,7 +35,7 @@
     </section>
 
     {{-- News and Media --}}
-    @include('frontend/components/new-web/media')
+    @include('frontend/components/new-web/khabor')
 
 
     <!-- phd modal  -->
