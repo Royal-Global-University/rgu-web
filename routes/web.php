@@ -5,6 +5,7 @@ use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ProgrammeController;
 use App\Http\Controllers\MediaController;
 use App\Http\Controllers\EboardController;
+use App\Http\Controllers\EventController;
 
 /*
 |--------------------------------------------------------------------------
@@ -6129,5 +6130,8 @@ Route::get('/api/media-light/{id}', [MediaController::class, 'getMediaDetails'])
 
 // Dynamic E-Board API
 Route::get('/api/e-board', [EboardController::class, 'getEboardList'])->name('api.e-board');
+
+// Dynamic Events API
+Route::get('/api/events', [EventController::class, 'getEventsList'])->name('api.events');
 
 

@@ -258,6 +258,10 @@
     {{-- E-Board --}}
     @include('frontend/components/new-web/e-board')
 
+
+    {{-- E-Board --}}
+    @include('frontend/dynamic/programs/events')
+
     {{-- <section class="dksh-section">
 
     <div class="dksh-title-wrap">
