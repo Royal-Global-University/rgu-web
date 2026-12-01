@@ -532,13 +532,7 @@
                         <!-- <p class="board-m-role">Assistant Professor</p>
                     <a href="" class="board-m-profile-link">View Profile</a> -->
                     </div>
-
-
                 </div>
-
-
-
-
             </div>
         </div>
 
