@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ProgrammeController;
 use App\Http\Controllers\MediaController;
+use App\Http\Controllers\EboardController;
 
 /*
 |--------------------------------------------------------------------------
@@ -6123,5 +6124,8 @@ Route::get('/news-media/{slug}', [MediaController::class, 'details'])->name('new
 Route::get('/api/media-corner', [MediaController::class, 'getMediaList'])->name('api.media-corner');
 Route::get('/api/media-corner/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-corner.details');
 Route::get('/api/media-light/{id}', [MediaController::class, 'getMediaDetails'])->name('api.media-light');
+
+// Dynamic E-Board API
+Route::get('/api/e-board', [EboardController::class, 'getEboardList'])->name('api.e-board');
 
 

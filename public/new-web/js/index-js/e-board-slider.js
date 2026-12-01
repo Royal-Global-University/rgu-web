@@ -42,25 +42,27 @@ let eboardDots = [];
 
 /* ===== CREATE CARDS ===== */
 
-eboardData.forEach((item, index) => {
+if (eboardTrack && eboardDotsContainer) {
+    eboardData.forEach((item, index) => {
 
-    const card = document.createElement("div");
-    card.className = "rgu-eboard-card";
-    card.innerHTML = `<img src="${item.img}" alt="${item.alt}">`;
+        const card = document.createElement("div");
+        card.className = "rgu-eboard-card";
+        card.innerHTML = `<img src="${item.img}" alt="${item.alt}">`;
 
-    eboardTrack.appendChild(card);
+        eboardTrack.appendChild(card);
 
-    const dot = document.createElement("span");
-    dot.className = "rgu-eboard-dot";
+        const dot = document.createElement("span");
+        dot.className = "rgu-eboard-dot";
 
-    if (index === 0) dot.classList.add("active");
+        if (index === 0) dot.classList.add("active");
 
-    eboardDotsContainer.appendChild(dot);
-});
+        eboardDotsContainer.appendChild(dot);
+    });
 
 
-eboardCards = document.querySelectorAll(".rgu-eboard-card");
-eboardDots = document.querySelectorAll(".rgu-eboard-dot");
+    eboardCards = eboardTrack.querySelectorAll(".rgu-eboard-card");
+    eboardDots = eboardDotsContainer.querySelectorAll(".rgu-eboard-dot");
+}
 
 
 if (eboardCards.length > 0) {
