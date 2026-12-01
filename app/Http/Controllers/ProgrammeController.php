@@ -197,14 +197,17 @@ class ProgrammeController extends Controller
                 $coursesRes = $allResponses[$schoolId] ?? null;
                 $courses = ($coursesRes && $coursesRes->successful()) ? ($coursesRes->json('data') ?? []) : [];
 
+                $schoolIsFee = array_key_exists('isFee', $school) ? (bool) $school['isFee'] : true;
                 $activeCourses = [];
                 foreach ($courses as $c) {
                     if (!isset($c['status']) || strtolower($c['status']) === 'active') {
                         $cName = $c['name'] ?? 'Programme';
                         $cSchool = $c['programmeName'] ?? $schoolName;
                         $slug = Str::slug($cName . '-' . $cSchool);
+                        $courseIsFee = array_key_exists('isFee', $c) ? (bool) $c['isFee'] : $schoolIsFee;
+                        $c['isFee'] = $courseIsFee;
                         $c['slug'] = $slug;
-                        $c['details_url'] = route('rgu-programme-details', ['slug' => $slug]);
+                        $c['details_url'] = $courseIsFee ? route('rgu-programme-details', ['slug' => $slug]) : null;
                         $activeCourses[] = $c;
                     }
                 }

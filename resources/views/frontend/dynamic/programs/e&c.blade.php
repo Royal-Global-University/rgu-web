@@ -108,6 +108,15 @@
             color: inherit;
         }
 
+        .rgu-program-card.rgu-program-card-static {
+            cursor: default;
+        }
+
+        .rgu-program-card.rgu-program-card-static:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
         /* ================================
            GLASS ANIMATION LOADER
         ================================= */
@@ -543,6 +552,8 @@
                     const coursesCount = courses.length;
 
                     let coursesCardsHtml = "";
+                    const schoolIsFeeFalse = (school.isFee === false || school.isFee === "false" || school.isFee === 0);
+
                     if (coursesCount > 0) {
                         coursesCardsHtml = '<div class="row g-3">';
                         courses.forEach(course => {
@@ -553,21 +564,36 @@
                             if (rawDuration) {
                                 duration = rawDuration.toLowerCase().indexOf("duration") === 0 ? rawDuration : "Duration: " + rawDuration;
                             }
-                            const slug = course.slug || slugify(courseTitle + "-" + schoolTitle);
-                            const link = course.details_url || ("/rgu-programme-details/" + slug);
 
-                            coursesCardsHtml += `
-                                <div class="col-lg-3 col-md-4 col-sm-6">
-                                    <a href="${escapeHtml(link)}" class="rgu-program-link">
-                                        <div class="rgu-program-card">
-                                            <div class="rgu-program-card-title">
-                                                ${escapeHtml(courseTitle)}
-                                            </div>
-                                            ${duration ? `<div class="rgu-program-card-duration">${escapeHtml(duration)}</div>` : ''}
-                                        </div>
-                                    </a>
+                            const courseIsFeeFalse = (course.isFee === false || course.isFee === "false" || course.isFee === 0);
+                            const isFeeDisabled = schoolIsFeeFalse || courseIsFeeFalse;
+
+                            const cardContentHtml = `
+                                <div class="rgu-program-card ${isFeeDisabled ? 'rgu-program-card-static' : ''}">
+                                    <div class="rgu-program-card-title">
+                                        ${escapeHtml(courseTitle)}
+                                    </div>
+                                    ${duration ? `<div class="rgu-program-card-duration">${escapeHtml(duration)}</div>` : ''}
                                 </div>
                             `;
+
+                            if (isFeeDisabled) {
+                                coursesCardsHtml += `
+                                    <div class="col-lg-3 col-md-4 col-sm-6">
+                                        ${cardContentHtml}
+                                    </div>
+                                `;
+                            } else {
+                                const slug = course.slug || slugify(courseTitle + "-" + schoolTitle);
+                                const link = course.details_url || ("/rgu-programme-details/" + slug);
+                                coursesCardsHtml += `
+                                    <div class="col-lg-3 col-md-4 col-sm-6">
+                                        <a href="${escapeHtml(link)}" class="rgu-program-link">
+                                            ${cardContentHtml}
+                                        </a>
+                                    </div>
+                                `;
+                            }
                         });
                         coursesCardsHtml += '</div>';
                     } else {
@@ -584,7 +610,6 @@
                                 <button class="accordion-button collapsed rgu-program-accordion-btn" type="button" data-bs-toggle="collapse"
                                     data-bs-target="#acc-${cleanSchoolId}" aria-expanded="false" aria-controls="acc-${cleanSchoolId}">
                                     <span>${escapeHtml(schoolName)}</span>
-                                    ${coursesCount > 0 ? `<span class="badge bg-light text-dark ms-2" style="font-size: 11px; font-weight: 600;">${coursesCount} ${coursesCount === 1 ? 'Programme' : 'Programmes'}</span>` : ''}
                                 </button>
                             </h2>
                             <div id="acc-${cleanSchoolId}" class="accordion-collapse collapse" aria-labelledby="heading-${cleanSchoolId}" data-bs-parent="#rguProgramAccordion">
