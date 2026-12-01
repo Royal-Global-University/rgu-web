@@ -1,3 +1,16 @@
+<style>
+    .rgu-news-desc {
+        display: -webkit-box !important;
+        -webkit-line-clamp: 3 !important;
+        line-clamp: 3 !important;
+        -webkit-box-orient: vertical !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis;
+        height: auto !important;
+        max-height: calc(1.7em * 3);
+    }
+</style>
+
 <section class="rgu-news-section">
         <div class="rgu-news-container">
 
@@ -8,7 +21,7 @@
                         <div id="newsDate" class="rgu-news-date"></div>
                         <h3 id="newsTitle" class="rgu-news-headline"></h3>
                         <p id="newsDesc" class="rgu-news-desc"></p>
-                        <a id="newsLink" href="https://rgu.ac/media-corner" class="rgu-news-read">READ MORE +</a>
+                        <a id="newsLink" href="/news-media" class="rgu-news-read">READ MORE +</a>
                     </div>
 
                 </div>
@@ -69,17 +82,16 @@
         }
 
         function extractCleanDesc(details) {
-            if (details.subtitle && details.subtitle.trim()) {
-                return details.subtitle.trim();
-            }
             if (details.description) {
                 const tmp = document.createElement("div");
                 tmp.innerHTML = details.description;
-                const txt = (tmp.textContent || tmp.innerText || "").trim();
-                if (txt.length > 320) {
-                    return txt.substring(0, 317) + "...";
+                const txt = (tmp.textContent || tmp.innerText || "").replace(/\s+/g, " ").trim();
+                if (txt) {
+                    return txt;
                 }
-                return txt;
+            }
+            if (details.subtitle && details.subtitle.trim()) {
+                return details.subtitle.trim();
             }
             return "";
         }
