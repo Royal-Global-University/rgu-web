@@ -43,7 +43,7 @@
                     <button class="rgu-news-btn rgu-news-next"><i class="bi bi-arrow-right"></i></button>
 
                     <div class="rgu-news-viewall">
-                        <a href="/media-corner">View all News +</a>
+                        <a href="/news-media">View all News +</a>
                     </div>
 
                 </div>
