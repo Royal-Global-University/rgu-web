@@ -12,6 +12,7 @@ class ProgrammeController extends Controller
 {
     protected string $apiBase = 'https://admin.rgu.ac/api/schools/website';
     protected string $courseApiBase = 'https://admin.rgu.ac/api/courses';
+    protected string $websiteCoursesApi = 'https://admin.rgu.ac/api/website/courses';
     protected string $secretKey = '4fab23f4690a5a8ccf9e8642f8297b1f92c48b01963881a7e767e68a86bb075a';
     protected int $cacheTtl = 300; // Cache TTL for single course detail view
 
@@ -274,5 +275,96 @@ class ProgrammeController extends Controller
                 return null;
             }
         });
+    }
+
+    /**
+     * Fetch active courses with fee structure from https://admin.rgu.ac/api/website/courses
+     * grouped by programmeName (School) and sorted alphabetically.
+     */
+    public function fetchCourseFeeGroups(): array
+    {
+        try {
+            $response = Http::withoutVerifying()->withHeaders([
+                'x-service-secret' => $this->secretKey,
+            ])->timeout(20)->get($this->websiteCoursesApi);
+
+            if (!$response->successful()) {
+                Log::warning('Website courses API error: ' . $response->status());
+                return [];
+            }
+
+            $courses = $response->json('data') ?? [];
+            if (!is_array($courses) || empty($courses)) {
+                return [];
+            }
+
+            $grouped = [];
+            foreach ($courses as $course) {
+                if (!is_array($course)) {
+                    continue;
+                }
+
+                // Keep only Active courses
+                if (isset($course['status']) && strtolower(trim((string) $course['status'])) !== 'active') {
+                    continue;
+                }
+
+                $schoolName = trim((string) ($course['programmeName'] ?? ''));
+                $courseName = trim((string) ($course['name'] ?? ''));
+                if ($schoolName === '' || $courseName === '') {
+                    continue;
+                }
+
+                $slug = Str::slug($courseName . '-' . $schoolName);
+                $course['slug'] = $slug;
+                $course['details_url'] = route('rgu-programme-details', ['slug' => $slug]);
+
+                $grouped[$schoolName][] = $course;
+            }
+
+            // Exclude schools where none of the courses have fee data (e.g., isFee = false programmes)
+            $grouped = array_filter($grouped, function ($schoolCourses) {
+                foreach ($schoolCourses as $c) {
+                    if (
+                        (isset($c['yearlyFee']) && is_numeric($c['yearlyFee'])) ||
+                        (isset($c['semFee']) && is_numeric($c['semFee'])) ||
+                        (isset($c['admission_fee']) && is_numeric($c['admission_fee']))
+                    ) {
+                        return true;
+                    }
+                }
+                return false;
+            });
+
+            // Sort schools alphabetically by school/programme name
+            uksort($grouped, fn ($a, $b) => strcasecmp($a, $b));
+
+            return $grouped;
+        } catch (\Throwable $e) {
+            Log::error('Website courses fee fetch error: ' . $e->getMessage());
+            return [];
+        }
+    }
+
+    /**
+     * Show the dynamic course fee page with live data from https://admin.rgu.ac/api/website/courses.
+     */
+    public function courseFee(Request $request)
+    {
+        $schoolFeeGroups = $this->fetchCourseFeeGroups();
+        return view('frontend/dynamic/programs/course-fee', compact('schoolFeeGroups'));
+    }
+
+    /**
+     * Return JSON of grouped course fees from https://admin.rgu.ac/api/website/courses.
+     */
+    public function getCourseFees(Request $request)
+    {
+        $schoolFeeGroups = $this->fetchCourseFeeGroups();
+        return response()->json([
+            'success' => true,
+            'data' => $schoolFeeGroups,
+        ])->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')
+          ->header('Pragma', 'no-cache');
     }
 }

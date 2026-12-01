@@ -68,7 +68,7 @@
                         <hr>
 
                         <h3 class="fw-bold pt-4 pb-3 text-dark text-capitalize headd3">B. Institutions /Schools
-                            /Programmes fee to be paid yearly/Semester Payment for New Students 2026-27
+                            /Programmes fee to be paid yearly/Semester Payment for New Students 2027-28
                         </h3>
 
                         <!-- ----- new ----- -->
@@ -4645,7 +4645,7 @@
                         <hr>
 
                         <h3 class="fw-bold pt-4 pb-3 text-dark text-capitalize headd3">B. Institutions /Schools
-                            /Programmes fee to be paid yearly/Semester Payment for New Students 2026-27
+                            /Programmes fee to be paid yearly/Semester Payment for New Students 2027-28
                         </h3>
 
                         <!-- ----- new ----- -->
