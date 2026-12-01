@@ -507,7 +507,7 @@
 
                     <div class="board-m-card-mini">
                         <div class="board-m-mini-img">
-                            <img src="mobile-assets/updated-faculty-img/no-pic.png" alt="">
+                            <img src="/mobile-assets/updated-faculty-img/rosie.JPG" alt="">
                         </div>
                         <h4>Rosey Brahma</h4>
                         <!-- <p class="board-m-role">Assistant Professor</p>
