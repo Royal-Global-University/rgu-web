@@ -1135,7 +1135,7 @@
 
                 name: "Royal School of Engineering and Technology (RSET)",
 
-                image: "https://www.rgu.ac/mobile-assets/school-rgu/soet.jpeg",
+                image: "/mobile-assets/ads/RSET.jpeg",
 
                 departmentPage: "https://www.rgu.ac/royal-s-school-of-engineering-technology",
 
@@ -1205,7 +1205,7 @@
 
                 name: "Royal School of Humanities and Social Sciences (RSHSS)",
 
-                image: "https://www.rgu.ac/mobile-assets/school-rgu/humanities.jpeg",
+                image: "/mobile-assets/ads/Humanities.jpeg",
 
                 departmentPage: "https://www.rgu.ac/royal-s-school-of-humanities",
 

@@ -54,7 +54,7 @@
                             <div class="card rounded d-flex flex-column"
                                 style="background-color: #fff; border: none; box-shadow: -1px 3px 5px 0px rgba(0,0,0,0.25); height: 100%;">
                                 <div class="p-3 text-center">
-                                    <i style="color: #27467A;" class="fas fa-mountain fa-3x"></i>
+                                    <i style="color: #27467A;" class="fa-duotone fa-solid fa-telescope fa-3x"></i>
 
                                 </div>
                                 <div class="card-body ">
@@ -131,7 +131,7 @@
                             <div class="p-4 card rounded d-flex flex-column"
                                 style="background-color: #fff; border: none; box-shadow: -1px 3px 5px 0px rgba(0,0,0,0.25);">
                                 <div class="p-3 text-center">
-                                    <i style="color: #27467A;" class="fas fa-mountain fa-4x"></i>
+                                    <i style="color: #27467A;" class="fa-duotone fa-solid fa-telescope fa-4x"></i>
 
                                 </div>
                                 <div class="card-body">
