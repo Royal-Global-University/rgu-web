@@ -3,9 +3,9 @@
     if (!isset($faculty)) {
         $facultyCtrl = app(\App\Http\Controllers\FacultyController::class);
         $faculty = $facultyCtrl->fetchFacultyById($facultyId);
-        $detailBlocks = $faculty ? $facultyCtrl->parseFullDetails($faculty['fullDetails'] ?? '') : [];
-    } elseif (!isset($detailBlocks)) {
-        $detailBlocks = $faculty ? app(\App\Http\Controllers\FacultyController::class)->parseFullDetails($faculty['fullDetails'] ?? '') : [];
+        $formattedDetailsHtml = $faculty ? $facultyCtrl->formatFullDetailsHtml($faculty['fullDetails'] ?? '') : '';
+    } elseif (!isset($formattedDetailsHtml)) {
+        $formattedDetailsHtml = $faculty ? app(\App\Http\Controllers\FacultyController::class)->formatFullDetailsHtml($faculty['fullDetails'] ?? '') : '';
     }
 @endphp
 @extends('frontend/new-master')
@@ -1007,6 +1007,114 @@
             }
 
         }
+
+        /*=========================================================
+          SINGLE BOX HTML FULL DETAILS STYLING (STRONG -> H1, REST -> H3)
+        =========================================================*/
+        .rgu-fp-details-box {
+            color: #444;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .rgu-fp-details-box h1.rgu-fp-detail-h1 {
+            color: #20315F;
+            font-family: "Playfair Display", serif;
+            font-size: 2.4rem;
+            font-weight: 700;
+            line-height: 1.35;
+            margin: 18px 0 8px 0;
+        }
+
+        .rgu-fp-details-box > h1.rgu-fp-detail-h1:first-child {
+            margin-top: 0;
+        }
+
+        .rgu-fp-details-box h3.rgu-fp-detail-h3 {
+            color: #444;
+            font-family: inherit;
+            font-size: 1.85rem;
+            font-weight: 400;
+            line-height: 1.75;
+            margin: 0 0 8px 0;
+        }
+
+        .rgu-fp-details-box > *:last-child {
+            margin-bottom: 0;
+        }
+
+        .rgu-fp-details-box br {
+            display: block;
+            content: "";
+            margin-top: 6px;
+        }
+
+        .rgu-fp-details-box .rgu-fp-line-break {
+            height: 14px;
+            margin: 0;
+        }
+
+        .rgu-fp-details-box ol,
+        .rgu-fp-details-box ul {
+            margin: 10px 0 16px;
+            padding-left: 28px;
+        }
+
+        .rgu-fp-details-box ol {
+            list-style-type: decimal;
+        }
+
+        .rgu-fp-details-box ul {
+            list-style-type: disc;
+        }
+
+        .rgu-fp-details-box li {
+            margin-bottom: 10px;
+            line-height: 1.75;
+            color: #444;
+            font-size: 1.85rem;
+        }
+
+        .rgu-fp-details-box li::marker {
+            color: #E15825;
+            font-weight: 700;
+        }
+
+        .rgu-fp-details-box li h1.rgu-fp-detail-h1,
+        .rgu-fp-details-box li h3.rgu-fp-detail-h3 {
+            display: inline;
+            margin: 0;
+        }
+
+        .rgu-fp-details-box a {
+            color: #E15825;
+            text-decoration: underline;
+        }
+
+        .rgu-fp-details-box table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+        }
+
+        .rgu-fp-details-box th,
+        .rgu-fp-details-box td {
+            border: 1px solid #e2e8f0;
+            padding: 10px 14px;
+            text-align: left;
+        }
+
+        @media (max-width: 767px) {
+            .rgu-fp-details-box h1.rgu-fp-detail-h1 {
+                font-size: 1.85rem;
+            }
+
+            .rgu-fp-details-box h3.rgu-fp-detail-h3,
+            .rgu-fp-details-box li {
+                font-size: 1.5rem;
+                line-height: 1.7;
+            }
+        }
     </style>
 
     <section class="pg-hero" style="height: 25vh;">
@@ -1092,88 +1200,11 @@
 
                     <div class="rgu-fp-content">
 
-                        @foreach ($detailBlocks as $block)
-                            @if ($block['type'] === 'list')
-                                <section class="rgu-fp-section">
-
-                                    <h2 class="rgu-fp-section-title">
-                                        {{ $block['title'] }}
-                                    </h2>
-
-                                    <ul class="rgu-fp-list">
-                                        @foreach ($block['items'] as $itemText)
-                                            <li>{{ $itemText }}</li>
-                                        @endforeach
-                                    </ul>
-
-                                </section>
-                            @elseif ($block['type'] === 'stats')
-                                <section class="rgu-fp-section">
-
-                                    @if (!empty($block['title']))
-                                        <h2 class="rgu-fp-section-title">
-                                            {{ $block['title'] }}
-                                        </h2>
-                                    @endif
-
-                                    <div class="rgu-fp-stats-grid">
-                                        @foreach ($block['items'] as $stat)
-                                            <div class="rgu-fp-stat-card">
-
-                                                <h3>{{ $stat['label'] }}</h3>
-
-                                                <p>
-                                                    @if (!empty($stat['values']) && is_array($stat['values']) && count($stat['values']) > 1)
-                                                        @foreach ($stat['values'] as $vIdx => $valPart)
-                                                            @if ($vIdx > 0)
-                                                                <span>|</span>
-                                                            @endif
-                                                            {{ $valPart }}
-                                                        @endforeach
-                                                    @else
-                                                        {{ $stat['value'] }}
-                                                    @endif
-                                                </p>
-
-                                            </div>
-                                        @endforeach
-                                    </div>
-
-                                </section>
-                            @elseif ($block['type'] === 'publications')
-                                <section class="rgu-fp-section">
-
-                                    <h2 class="rgu-fp-section-title">
-                                        {{ $block['title'] }}
-                                    </h2>
-
-                                    <ol class="rgu-fp-publication-list">
-                                        @foreach ($block['items'] as $pubText)
-                                            <li>{{ $pubText }}</li>
-                                        @endforeach
-                                    </ol>
-
-                                </section>
-                            @elseif ($block['type'] === 'tags')
-                                <section class="rgu-fp-section">
-
-                                    <h2 class="rgu-fp-section-title">
-                                        {{ $block['title'] }}
-                                    </h2>
-
-                                    <div class="rgu-fp-tags">
-                                        @foreach ($block['items'] as $tagText)
-                                            <span>{{ $tagText }}</span>
-                                        @endforeach
-                                    </div>
-
-                                </section>
-                            @elseif ($block['type'] === 'raw')
-                                <section class="rgu-fp-section">
-                                    {!! $block['html'] !!}
-                                </section>
-                            @endif
-                        @endforeach
+                        @if (!empty($formattedDetailsHtml))
+                            <section class="rgu-fp-section rgu-fp-details-box">
+                                {!! $formattedDetailsHtml !!}
+                            </section>
+                        @endif
 
                     </div>
                     <!-- END CONTENT -->

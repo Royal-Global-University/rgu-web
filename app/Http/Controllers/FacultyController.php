@@ -182,14 +182,6 @@ class FacultyController extends Controller
             return [];
         }
 
-        // Stat section headers (rendered as <h2 class="rgu-fp-section-title"> above a .rgu-fp-stats-grid)
-        $statSectionHeaders = [
-            'paper publications in journals',
-            'paper publication in journals',
-            'publications in journals',
-            'journal publications',
-        ];
-
         // Known experience / highlight stat card labels
         $statLabels = [
             'total experience',
@@ -198,17 +190,10 @@ class FacultyController extends Controller
             'industry experience',
             'research experience',
             'research (outside teaching)',
-            'national',
-            'international',
-            'national journals',
-            'international journals',
-            'scopus',
-            'web of science',
-            'wos',
-            'ugc',
-            'ugc care',
-            'peer reviewed',
-            'indexed',
+            'paper publications in journals',
+            'paper publication in journals',
+            'publications in journals',
+            'journal publications',
             'patents published',
             'patents granted',
             'books published',
@@ -223,6 +208,38 @@ class FacultyController extends Controller
             'phd supervised',
             'm.tech guided',
             'm.phil guided',
+        ];
+
+        // Stat labels that can hold multiple sub-lines (e.g. National: 3 | International: 20)
+        $multiLineStatLabels = [
+            'paper publications in journals',
+            'paper publication in journals',
+            'publications in journals',
+            'journal publications',
+            'patents published',
+            'patents granted',
+        ];
+
+        // Sub-metric prefixes that belong inside a parent stat card (e.g. National: 3, International: 20)
+        $subMetricPrefixes = [
+            'national',
+            'international',
+            'national journals',
+            'international journals',
+            'scopus',
+            'web of science',
+            'wos',
+            'ugc',
+            'ugc care',
+            'peer reviewed',
+            'indexed',
+            'conference',
+            'total',
+            'published',
+            'granted',
+            'filed',
+            'ongoing',
+            'completed',
         ];
 
         // Labels that are a stat card ONLY when they have an inline value (e.g. "Projects Undertaken: 10")
@@ -314,43 +331,46 @@ class FacultyController extends Controller
             $text = $entry['text'];
             $cleanLower = strtolower(rtrim($text, ': '));
 
-            // 0. Check stat section header (e.g. "Paper publications in journals:")
-            //    Opens a titled stats grid so National, International, Patents, Books, etc. render as cards under it
-            if (in_array($cleanLower, $statSectionHeaders, true)) {
-                $currentSectionIdx = null;
-                $blocks[] = [
-                    'type' => 'stats',
-                    'title' => rtrim($text, ': '),
-                    'items' => [],
-                ];
-                $currentStatsIdx = count($blocks) - 1;
-                continue;
-            }
-
-            // 1. Check inline "Stat Label: Value" (e.g. "National: 3", "International: 20", "Patents Published: 1", "Projects Undertaken: 10")
+            // 1. Check inline "Stat Label: Value" (e.g. "Total Experience: 16 years", "Projects Undertaken: 10")
             $matchedInlineStat = false;
             if (strpos($text, ':') !== false) {
                 [$possibleLabel, $possibleVal] = array_map('trim', explode(':', $text, 2));
                 $possibleLabelLower = strtolower($possibleLabel);
-                $isKnownStat = in_array($possibleLabelLower, $statLabels, true);
-                // Inside an active titled stats section (e.g. under "Paper publications in journals"),
-                // treat any concise "Label: Value" line as a card under that header too
-                $isInlineCardUnderStatsHeader = $currentStatsIdx !== null
-                    && !empty($blocks[$currentStatsIdx]['title'])
-                    && !in_array($possibleLabelLower, $knownHeadings, true)
-                    && mb_strlen($possibleLabel) <= 50
-                    && mb_strlen($possibleVal) <= 60;
+                if ($possibleVal !== '' && in_array($possibleLabelLower, $statLabels, true)) {
+                    $values = [$possibleVal];
 
-                if ($possibleVal !== '' && ($isKnownStat || $isInlineCardUnderStatsHeader)) {
+                    // If this is a multi-line stat label (e.g. "Paper publications in journals: National: 3"),
+                    // also absorb any immediately following sub-metric lines (e.g. "International: 20")
+                    if (in_array($possibleLabelLower, $multiLineStatLabels, true)) {
+                        while ($i + 1 < $count) {
+                            $peekText = $entries[$i + 1]['text'];
+                            $peekLower = strtolower(rtrim($peekText, ': '));
+                            $peekPrefix = strpos($peekText, ':') !== false
+                                ? strtolower(trim(explode(':', $peekText, 2)[0]))
+                                : '';
+                            if (
+                                $peekPrefix !== '' &&
+                                in_array($peekPrefix, $subMetricPrefixes, true) &&
+                                !in_array($peekLower, $statLabels, true) &&
+                                !in_array($peekLower, $knownHeadings, true)
+                            ) {
+                                $values[] = $peekText;
+                                $i++;
+                            } else {
+                                break;
+                            }
+                        }
+                    }
+
                     $currentSectionIdx = null;
                     if ($currentStatsIdx === null) {
-                        $blocks[] = ['type' => 'stats', 'title' => null, 'items' => []];
+                        $blocks[] = ['type' => 'stats', 'items' => []];
                         $currentStatsIdx = count($blocks) - 1;
                     }
                     $blocks[$currentStatsIdx]['items'][] = [
                         'label' => $possibleLabel,
-                        'values' => [$possibleVal],
-                        'value' => $possibleVal,
+                        'values' => $values,
+                        'value' => implode(' | ', $values),
                     ];
                     $matchedInlineStat = true;
                 }
@@ -359,11 +379,13 @@ class FacultyController extends Controller
                 continue;
             }
 
-            // 2. Check standalone stat label followed by value on the next line
+            // 2. Check standalone stat label followed by value(s) on the next line(s)
             //    (skip dualHeadingOrStatLabels here so standalone "Projects Undertaken:" stays a list section)
             if (in_array($cleanLower, $statLabels, true) && !in_array($cleanLower, $dualHeadingOrStatLabels, true)) {
-                $nextVal = '';
-                if ($i + 1 < $count) {
+                $values = [];
+                $isMultiLine = in_array($cleanLower, $multiLineStatLabels, true);
+
+                while ($i + 1 < $count) {
                     $nextEntry = $entries[$i + 1];
                     $nextText = $nextEntry['text'];
                     $nextCleanLower = strtolower(rtrim($nextText, ': '));
@@ -371,27 +393,44 @@ class FacultyController extends Controller
                         ? strtolower(trim(explode(':', $nextText, 2)[0]))
                         : '';
 
+                    // Stop if the next line is another stat label, known section heading, or styled heading
                     if (
-                        !in_array($nextCleanLower, $statLabels, true) &&
-                        !in_array($nextCleanLower, $statSectionHeaders, true) &&
-                        !in_array($nextInlineLabel, $statLabels, true) &&
-                        !in_array($nextCleanLower, $knownHeadings, true) &&
-                        !($nextEntry['isHeadingStyle'] && $nextEntry['tag'] !== 'li')
+                        in_array($nextCleanLower, $statLabels, true) ||
+                        in_array($nextInlineLabel, $statLabels, true) ||
+                        in_array($nextCleanLower, $knownHeadings, true) ||
+                        ($nextEntry['isHeadingStyle'] && $nextEntry['tag'] !== 'li')
                     ) {
-                        $nextVal = $nextText;
+                        break;
+                    }
+
+                    if ($isMultiLine) {
+                        // Consume sub-metric lines ("National: 3", "International: 20") or the first value line
+                        $isSubMetric = ($nextInlineLabel !== '' && in_array($nextInlineLabel, $subMetricPrefixes, true));
+                        if (empty($values) || $isSubMetric) {
+                            $values[] = $nextText;
+                            $i++;
+                            if (!$isSubMetric) {
+                                break;
+                            }
+                        } else {
+                            break;
+                        }
+                    } else {
+                        $values[] = $nextText;
                         $i++;
+                        break;
                     }
                 }
 
                 $currentSectionIdx = null;
                 if ($currentStatsIdx === null) {
-                    $blocks[] = ['type' => 'stats', 'title' => null, 'items' => []];
+                    $blocks[] = ['type' => 'stats', 'items' => []];
                     $currentStatsIdx = count($blocks) - 1;
                 }
                 $blocks[$currentStatsIdx]['items'][] = [
                     'label' => rtrim($text, ': '),
-                    'values' => [$nextVal !== '' ? $nextVal : '-'],
-                    'value' => $nextVal !== '' ? $nextVal : '-',
+                    'values' => !empty($values) ? $values : ['-'],
+                    'value' => !empty($values) ? implode(' | ', $values) : '-',
                 ];
                 continue;
             }
@@ -454,6 +493,309 @@ class FacultyController extends Controller
     }
 
     /**
+     * Check whether a DOMNode contains any block-level descendant.
+     */
+    protected function nodeHasBlockDescendant(\DOMNode $node): bool
+    {
+        $blockTags = ['p', 'div', 'section', 'article', 'blockquote', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'table'];
+        if (!$node->hasChildNodes()) {
+            return false;
+        }
+        foreach ($node->childNodes as $child) {
+            if ($child->nodeType === XML_ELEMENT_NODE) {
+                if (in_array(strtolower($child->nodeName), $blockTags, true)) {
+                    return true;
+                }
+                if ($this->nodeHasBlockDescendant($child)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /**
+     * Convert an inline DOM subtree into HTML segments of h1 (for <strong>/<b>)
+     * and h3 (for all other text), turning <br> into separate lines.
+     */
+    protected function convertInlineNodeToH1H3(\DOMNode $container, \DOMDocument $dom, bool $insideStrong = false): array
+    {
+        $segments = []; // each: ['type' => 'h1'|'h3'|'br', 'html' => string]
+
+        $walk = function (\DOMNode $node, bool $isStrong) use (&$walk, &$segments, $dom) {
+            if ($node->nodeType === XML_TEXT_NODE) {
+                $rawText = $node->nodeValue ?? '';
+                if (preg_match('/\r\n|\r|\n/', $rawText)) {
+                    $lines = preg_split('/\r\n|\r|\n/', $rawText);
+                    foreach ($lines as $idx => $line) {
+                        if ($line !== '') {
+                            $segments[] = [
+                                'type' => $isStrong ? 'h1' : 'h3',
+                                'html' => htmlspecialchars($line, ENT_QUOTES | ENT_HTML5, 'UTF-8'),
+                            ];
+                        }
+                        if ($idx < count($lines) - 1) {
+                            $segments[] = ['type' => 'br', 'html' => ''];
+                        }
+                    }
+                } elseif ($rawText !== '') {
+                    $segments[] = [
+                        'type' => $isStrong ? 'h1' : 'h3',
+                        'html' => htmlspecialchars($rawText, ENT_QUOTES | ENT_HTML5, 'UTF-8'),
+                    ];
+                }
+                return;
+            }
+
+            if ($node->nodeType !== XML_ELEMENT_NODE) {
+                return;
+            }
+
+            $tag = strtolower($node->nodeName);
+            if ($tag === 'br') {
+                $segments[] = ['type' => 'br', 'html' => ''];
+                return;
+            }
+
+            if ($tag === 'strong' || $tag === 'b') {
+                foreach ($node->childNodes as $child) {
+                    $walk($child, true);
+                }
+                return;
+            }
+
+            if (in_array($tag, ['em', 'i', 'u', 'sup', 'sub', 'a'], true)) {
+                $inner = '';
+                foreach ($node->childNodes as $child) {
+                    $inner .= $dom->saveHTML($child);
+                }
+                // Check if strong exists inside this inline element
+                $childStrong = $isStrong || (bool) preg_match('/<(strong|b)\b/i', $inner);
+                if ($tag === 'a' && $node instanceof \DOMElement) {
+                    $href = htmlspecialchars($node->getAttribute('href'), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                    $safeInner = strip_tags($inner, '<em><i><u><sup><sub>');
+                    $segments[] = [
+                        'type' => $childStrong ? 'h1' : 'h3',
+                        'html' => '<a href="' . $href . '" target="_blank" rel="noopener noreferrer">' . $safeInner . '</a>',
+                    ];
+                } else {
+                    $safeInner = strip_tags($inner, '<em><i><u><sup><sub><a>');
+                    $segments[] = [
+                        'type' => $childStrong ? 'h1' : 'h3',
+                        'html' => "<{$tag}>{$safeInner}</{$tag}>",
+                    ];
+                }
+                return;
+            }
+
+            foreach ($node->childNodes as $child) {
+                $walk($child, $isStrong);
+            }
+        };
+
+        foreach ($container->childNodes as $child) {
+            $walk($child, $insideStrong);
+        }
+
+        // Merge consecutive segments of the same type (h1 or h3), split cleanly on br
+        $merged = [];
+        foreach ($segments as $seg) {
+            if ($seg['type'] === 'br') {
+                $merged[] = $seg;
+                continue;
+            }
+            $plainSeg = trim(html_entity_decode(strip_tags($seg['html']), ENT_QUOTES | ENT_HTML5, 'UTF-8'), " \t\xC2\xA0");
+            if ($plainSeg === '') {
+                // Keep whitespace only if appending to an existing same-type segment
+                if (!empty($merged) && $merged[count($merged) - 1]['type'] === $seg['type']) {
+                    $merged[count($merged) - 1]['html'] .= ' ';
+                }
+                continue;
+            }
+            if (!empty($merged) && $merged[count($merged) - 1]['type'] === $seg['type']) {
+                $merged[count($merged) - 1]['html'] .= $seg['html'];
+            } else {
+                $merged[] = $seg;
+            }
+        }
+
+        return $merged;
+    }
+
+    /**
+     * Render formatted HTML recursively:
+     * - Text inside <strong>/<b> becomes <h1 class="rgu-fp-detail-h1">
+     * - All other text becomes <h3 class="rgu-fp-detail-h3">
+     * - <br> / empty break blocks become separate lines
+     * - <ol>/<ul>/<li> and <table> retain their structure with h1/h3 text inside
+     */
+    protected function renderFormattedNode(\DOMNode $node, \DOMDocument $dom): string
+    {
+        if ($node->nodeType === XML_TEXT_NODE) {
+            $txt = trim(html_entity_decode($node->nodeValue ?? '', ENT_QUOTES | ENT_HTML5, 'UTF-8'), " \t\n\r\0\x0B\xC2\xA0");
+            if ($txt === '') {
+                return '';
+            }
+            $lines = preg_split('/\r\n|\r|\n/', trim($node->nodeValue ?? ''));
+            $out = '';
+            foreach ($lines as $line) {
+                $cleanLine = trim($line);
+                if ($cleanLine !== '') {
+                    $out .= '<h3 class="rgu-fp-detail-h3">' . htmlspecialchars($cleanLine, ENT_QUOTES | ENT_HTML5, 'UTF-8') . '</h3>';
+                }
+            }
+            return $out;
+        }
+
+        if ($node->nodeType !== XML_ELEMENT_NODE) {
+            return '';
+        }
+
+        $tag = strtolower($node->nodeName);
+
+        if ($tag === 'br') {
+            return '<div class="rgu-fp-line-break"></div>';
+        }
+
+        if ($tag === 'table') {
+            return $dom->saveHTML($node);
+        }
+
+        if ($tag === 'ol' || $tag === 'ul') {
+            $itemsHtml = '';
+            foreach ($node->childNodes as $child) {
+                if ($child->nodeType === XML_ELEMENT_NODE && strtolower($child->nodeName) === 'li') {
+                    $liContent = $this->renderFormattedNode($child, $dom);
+                    if (trim($liContent) !== '') {
+                        $itemsHtml .= '<li>' . $liContent . '</li>';
+                    }
+                }
+            }
+            return $itemsHtml !== '' ? "<{$tag}>{$itemsHtml}</{$tag}>" : '';
+        }
+
+        if ($tag === 'li') {
+            // Flatten nested divs/p inside li into clean h1/h3 content
+            $segs = $this->convertInlineNodeToH1H3($node, $dom);
+            $out = '';
+            foreach ($segs as $seg) {
+                if ($seg['type'] === 'br') {
+                    $out .= '<br>';
+                } else {
+                    $trimmed = trim($seg['html']);
+                    if ($trimmed !== '') {
+                        $cls = $seg['type'] === 'h1' ? 'rgu-fp-detail-h1' : 'rgu-fp-detail-h3';
+                        $out .= "<{$seg['type']} class=\"{$cls}\">{$trimmed}</{$seg['type']}>";
+                    }
+                }
+            }
+            // Strip trailing <br> inside li
+            return preg_replace('/(?:<br\s*\/?>\s*)+$/i', '', $out);
+        }
+
+        // If node wraps block children (e.g. root wrapper, nested divs/spans), walk its children
+        if ($this->nodeHasBlockDescendant($node)) {
+            $out = '';
+            foreach ($node->childNodes as $child) {
+                $out .= $this->renderFormattedNode($child, $dom);
+            }
+            return $out;
+        }
+
+        // Leaf block (<p>, <div>, <h1>-<h6>, <span>, <strong>, etc.)
+        $isHeadingOrStrongTag = in_array($tag, ['h1', 'h2', 'strong', 'b'], true);
+        $segs = $this->convertInlineNodeToH1H3($node, $dom, $isHeadingOrStrongTag);
+
+        // Check if this leaf block has only <br> (blank line spacer)
+        $hasText = false;
+        $hasBr = false;
+        foreach ($segs as $seg) {
+            if ($seg['type'] === 'br') {
+                $hasBr = true;
+            } elseif (trim(strip_tags($seg['html'])) !== '') {
+                $hasText = true;
+            }
+        }
+
+        if (!$hasText) {
+            return $hasBr ? '<div class="rgu-fp-line-break"></div>' : '';
+        }
+
+        $out = '';
+        foreach ($segs as $seg) {
+            if ($seg['type'] === 'br') {
+                $out .= '<div class="rgu-fp-line-break"></div>';
+            } else {
+                $trimmed = trim($seg['html']);
+                if ($trimmed !== '') {
+                    $cls = $seg['type'] === 'h1' ? 'rgu-fp-detail-h1' : 'rgu-fp-detail-h3';
+                    $out .= "<{$seg['type']} class=\"{$cls}\">{$trimmed}</{$seg['type']}>";
+                }
+            }
+        }
+        return $out;
+    }
+
+    /**
+     * Sanitize and format CMS fullDetails HTML so it renders cleanly one by one
+     * in a single card box:
+     * - Text inside <strong>/<b> -> <h1 class="rgu-fp-detail-h1">
+     * - All remaining text       -> <h3 class="rgu-fp-detail-h3">
+     * - <br> / spacer blocks     -> separate lines
+     */
+    public function formatFullDetailsHtml(?string $html): string
+    {
+        $html = trim((string) $html);
+        if ($html === '') {
+            return '';
+        }
+
+        // Ignore placeholder-only content (e.g. "." or empty <p><br></p>)
+        $plainCheck = trim(
+            strip_tags(html_entity_decode($html, ENT_QUOTES | ENT_HTML5, 'UTF-8')),
+            " \t\n\r\0\x0B\xC2\xA0.-–—"
+        );
+        if ($plainCheck === '') {
+            return '';
+        }
+
+        try {
+            $dom = new \DOMDocument('1.0', 'UTF-8');
+            libxml_use_internal_errors(true);
+            $dom->loadHTML(
+                '<?xml encoding="UTF-8"><div id="__rgu_root__">' . $html . '</div>',
+                LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD
+            );
+            libxml_clear_errors();
+
+            $root = $dom->getElementById('__rgu_root__');
+            if (!$root) {
+                return $html;
+            }
+
+            // Strip unsafe tags (script, style, iframe)
+            $xpath = new \DOMXPath($dom);
+            foreach ($xpath->query('//*[@id="__rgu_root__"]//*[self::script or self::style or self::iframe]') as $badNode) {
+                $badNode->parentNode?->removeChild($badNode);
+            }
+
+            $out = $this->renderFormattedNode($root, $dom);
+
+            // Collapse multiple consecutive line-break spacers into a single clean break
+            $out = preg_replace('/(?:\s*<div class="rgu-fp-line-break"><\/div>\s*){2,}/i', '<div class="rgu-fp-line-break"></div>', $out);
+
+            // Remove leading/trailing line-break spacers
+            $out = preg_replace('/^(?:\s*<div class="rgu-fp-line-break"><\/div>)+/i', '', $out);
+            $out = preg_replace('/(?:\s*<div class="rgu-fp-line-break"><\/div>)+$/i', '', $out);
+
+            return trim($out);
+        } catch (\Throwable $e) {
+            Log::warning('Faculty fullDetails format warning: ' . $e->getMessage());
+            return $html;
+        }
+    }
+
+    /**
      * Render the dynamic faculty profile page (defaults to ID 6b0fa9755ef6c904c1441edd).
      * Served with no-store headers so any CMS/API update reflects immediately on reload.
      */
@@ -461,13 +803,13 @@ class FacultyController extends Controller
     {
         $facultyId = $id ?: self::DEFAULT_FACULTY_ID;
         $faculty = $this->fetchFacultyById($facultyId);
-        $detailBlocks = $faculty ? $this->parseFullDetails($faculty['fullDetails'] ?? '') : [];
+        $formattedDetailsHtml = $faculty ? $this->formatFullDetailsHtml($faculty['fullDetails'] ?? '') : '';
 
         return response()
             ->view('frontend.dynamic.school&faculty.faculty', [
                 'faculty' => $faculty,
                 'facultyId' => $facultyId,
-                'detailBlocks' => $detailBlocks,
+                'formattedDetailsHtml' => $formattedDetailsHtml,
             ])
             ->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')
             ->header('Pragma', 'no-cache');
@@ -490,7 +832,7 @@ class FacultyController extends Controller
         return response()->json([
             'success' => true,
             'data' => $faculty,
-            'blocks' => $this->parseFullDetails($faculty['fullDetails'] ?? ''),
+            'formattedDetailsHtml' => $this->formatFullDetailsHtml($faculty['fullDetails'] ?? ''),
         ])->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')
           ->header('Pragma', 'no-cache');
     }
