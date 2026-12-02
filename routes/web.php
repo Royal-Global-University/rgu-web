@@ -6,6 +6,7 @@ use App\Http\Controllers\ProgrammeController;
 use App\Http\Controllers\MediaController;
 use App\Http\Controllers\EboardController;
 use App\Http\Controllers\EventController;
+use App\Http\Controllers\FacultyController;
 
 /*
 |--------------------------------------------------------------------------
@@ -6133,5 +6134,9 @@ Route::get('/api/e-board', [EboardController::class, 'getEboardList'])->name('ap
 
 // Dynamic Events API
 Route::get('/api/events', [EventController::class, 'getEventsList'])->name('api.events');
+
+// Dynamic Faculty Profile
+Route::get('/faculty/{id?}', [FacultyController::class, 'show'])->name('faculty.profile');
+Route::get('/api/faculty/{id}', [FacultyController::class, 'getFacultyDetails'])->name('api.faculty.details');
 
 
