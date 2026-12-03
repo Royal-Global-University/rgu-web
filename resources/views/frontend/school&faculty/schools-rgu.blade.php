@@ -1089,7 +1089,7 @@
 
                 departmentPage: "/royal-school-of-education",
 
-                facultyPage: "/faculty-rse",
+                facultyPage: "",
 
                 departments: [
 
