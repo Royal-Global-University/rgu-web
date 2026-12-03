@@ -1479,17 +1479,17 @@
         // 1. Define the courses array
         const coursesData = [{
                 title: "Bachelor of Performing Art — (Theatre)",
-                duration: "4 years",
+                duration: "2 years",
                 link: "/programme-bachelor-of-performing-art-theatre"
             },
             {
                 title: "Bachelor of Performing Art — (Dance) Odissi/Folk/ Sattriya/ Kathak Bharatnatyam",
-                duration: "4 Years",
+                duration: "2 Years",
                 link: "/programme-bachelor-of-performing-art-dance"
             },
             {
                 title: "Bachelor of Performing Art — (Music) Tabla / Hindustani Classical Vocal ",
-                duration: "4 Years",
+                duration: "2 Years",
                 link: "/programme-bachelor-of-performing-art-music"
             }
 

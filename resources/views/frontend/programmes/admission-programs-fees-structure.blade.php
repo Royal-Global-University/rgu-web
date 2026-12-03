@@ -4015,10 +4015,10 @@
                         <!-- ----- new ----- -->
 
                         <!-- ----- new ----- -->
-                        {{-- <div>
+                        <div>
                             <div style="background-color: #c7daf9; display: flex; justify-content: center; align-items: center; margin-top: 40px;"
                                 class="text-dark fw-bold para1 p-2">
-                                <th>Royal School of Performing Arts(RSPA)</th>
+                                <th>Royal School of Performing Arts (RSPA)</th>
                             </div>
                             <div class="table-responsive">
                                 <table class="table border table-responsive table-striped  vertical-scroll">
@@ -4038,13 +4038,13 @@
                                                         Bachelor of Performing Art — (Theatre)</strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-theatre') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee:
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>-</td>
-                                            <td>-</td>
+                                            <td>50,000.00</td>
+                                            <td>26,500.00</td>
                                             <td><a href="{{ route('programme-bachelor-of-performing-art-theatre') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4058,13 +4058,13 @@
                                                         Bachelor of Performing Art — (Dance) Odissi/Folk/ Sattriya/ Kathak Bharatnatyam</strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-dance') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee:
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>-</td>
-                                            <td>-</td>
+                                            <td>50,000.00</td>
+                                            <td>26,500.00</td>
                                             <td><a href="{{ route('programme-bachelor-of-performing-art-dance') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4076,12 +4076,12 @@
                                                     <strong style="color: #3c096c;" class="#">Course: Bachelor of Performing Art — (Music) Tabla / Hindustani Classical Vocal </strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-music') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>-</td>
-                                            <td>-</td>
+                                            <td>50,000.00</td>
+                                            <td>26,500.00</td>
                                             <td><a href="{{ route('programme-bachelor-of-performing-art-music') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4090,7 +4090,7 @@
                                     </tbody>
                                 </table>
                             </div>
-                        </div> --}}
+                        </div>
                         <!-- ----- new ----- -->
 
                         <!-- ----- new ----- -->
@@ -8626,7 +8626,7 @@
                                                         Bachelor of Performing Art — (Theatre)</strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-theatre') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee:
                                                             60000.00</span></a>
                                                 </p>
@@ -8646,7 +8646,7 @@
                                                         Bachelor of Performing Art — (Dance) Odissi/Folk/ Sattriya/ Kathak Bharatnatyam</strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-dance') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee:
                                                             60000.00</span></a>
                                                 </p>
@@ -8664,7 +8664,7 @@
                                                     <strong style="color: #3c096c;" class="#">Course: Bachelor of Performing Art — (Music) Tabla / Hindustani Classical Vocal </strong>
                                                     <br>
                                                     <a href="{{ route('programme-bachelor-of-performing-art-music') }}"
-                                                        class="text-primary"><span style="font-size: 16px;">Duration: 4
+                                                        class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>

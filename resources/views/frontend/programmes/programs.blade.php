@@ -2226,7 +2226,7 @@
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">Bachelor of Performing Art — (Theatre)
                                             </div>
-                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
+                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
                                         </div>
                                     </a>
                                 </div>
@@ -2235,7 +2235,7 @@
                                     <a href="/programme-bachelor-of-performing-art-dance" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">Bachelor of Performing Art — (Dance)</div>
-                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
+                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
                                         </div>
                                     </a>
                                 </div>
@@ -2246,7 +2246,7 @@
                                             <div class="rgu-program-card-title">
                                                 Bachelor of Performing Art — (Music)
                                             </div>
-                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
+                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
                                         </div>
                                     </a>
                                 </div>
