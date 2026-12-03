@@ -489,6 +489,24 @@
 
                     <div class="board-m-card-mini">
                         <div class="board-m-mini-img">
+                            <img src="/advisor-leadership/Amarjyoti.jpeg" alt="">
+                        </div>
+                        <h4>Prof. (Dr.) Amarjyoti Choudhury</h4>
+                        {{-- <p class="board-m-role">Assistant Professor</p> --}}
+                    <a href="/advisor-dr-amarjyoti-choudhury" class="board-m-profile-link">View Profile</a>
+                    </div>
+
+                    <div class="board-m-card-mini">
+                        <div class="board-m-mini-img">
+                            <img src="/mobile-assets/updated-faculty-img/Pradip-Jyoti-Mahanta-RSL.png" alt="">
+                        </div>
+                        <h4>Prof. Pradip Jyoti Mahanta</h4>
+                        {{-- <p class="board-m-role">Assistant Professor</p> --}}
+                    <a href="/faculty-pradip-jyoti-mahanta" class="board-m-profile-link">View Profile</a>
+                    </div>
+
+                    <div class="board-m-card-mini">
+                        <div class="board-m-mini-img">
                             <img src="https://www.rgu.ac/mobile-assets/updated-faculty-img/sattyakee.jpg" alt="">
                         </div>
                         <h4>Sattyakee D'Com Bhuyan</h4>
@@ -529,6 +547,14 @@
                             <img src="/mobile-assets/updated-faculty-img/Ankita.JPG" alt="">
                         </div>
                         <h4>Ankita Kulabhi</h4>
+                        <!-- <p class="board-m-role">Assistant Professor</p>
+                    <a href="" class="board-m-profile-link">View Profile</a> -->
+                    </div>
+                    <div class="board-m-card-mini">
+                        <div class="board-m-mini-img">
+                            <img src="/mobile-assets/updated-faculty-img/no-pic.png" alt="">
+                        </div>
+                        <h4>Baburam Saikia</h4>
                         <!-- <p class="board-m-role">Assistant Professor</p>
                     <a href="" class="board-m-profile-link">View Profile</a> -->
                     </div>
