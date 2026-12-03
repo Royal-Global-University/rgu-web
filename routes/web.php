@@ -3365,6 +3365,10 @@ Route::get('/media-corner', function () {
     return view('/frontend/media-corner/media-corner');
 })->name('media-corner');
 
+Route::get('/fourth-edition-of-sabdakalpa-features-new-zealand-poet-dr-christine-chen', function () {
+    return view('/frontend/media-corner/2026/nov/news15');
+})->name('fourth-edition-of-sabdakalpa-features-new-zealand-poet-dr-christine-chen');
+
 Route::get('/heraise-royal-global-universitys-first-theatre-production-spotlights-assams-vanishing-art-form-of-ojapali', function () {
     return view('/frontend/media-corner/2026/nov/news14');
 })->name('heraise-royal-global-universitys-first-theatre-production-spotlights-assams-vanishing-art-form-of-ojapali');

@@ -47,6 +47,15 @@
                     $newsItems = [
                         [
                             'title' =>
+                                'Fourth edition of Sabdakalpa features New Zealand poet Dr Christine Chen',
+                            'summary' => '',
+                            'date' => 'Guwahati, December 2, 2026:',
+                            'link' =>'/fourth-edition-of-sabdakalpa-features-new-zealand-poet-dr-christine-chen',
+                            'image' => '/mobile-assets/media-corner/2026/nov/dec/1.jpeg',
+                            'content' => 'The Assam Royal Global University, under the aegis of the Office of the Author in Residence, recently organised the fourth edition of Sabdakalpa, its monthly literary meet, on November 23, featuring an invited lecture by noted New Zealand based poet, translator, editor, and publisher Dr Christine Chen.',
+                        ],
+                        [
+                            'title' =>
                                 '‘Heraise’: Royal Global University’s first theatre production spotlights Assam’s vanishing art form of Ojapali',
                             'summary' => 'Sangeet Natak Akademi Awardee Bhaskar Jyoti Ojah makes his dramatic stage debut',
                             'date' => 'Guwahati, November 28, 2026:',
