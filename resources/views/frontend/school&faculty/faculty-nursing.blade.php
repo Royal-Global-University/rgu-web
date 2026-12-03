@@ -261,17 +261,6 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="/mobile-assets/updated-faculty-img/Kangkana-Talukdar.png" alt="Profile image">
-                            </div>
-                            <h3 class="card-name">Ms. Kangkana Talukdar</h3>
-                            <p class="card-designation">Assistant Professor</p>
-                            <a href="/faculty-kangkana-talukdar" class="profile-link">View Profile</a>
-                        </div>
-                    </div>
-
                      <div class="col-lg-3 col-md-6 mb-4">
                         <div class="card">
                             <div class="card-image">
@@ -390,16 +379,6 @@
                             <h3 class="card-name">Ms. Pankhi Lahkar</h3>
                             <p class="card-designation">Lecturer/Tutor</p>
                             <a href="/faculty-pankhi-lahkar" class="profile-link">View Profile</a>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6 mb-4">
-                        <div class="card">
-                            <div class="card-image">
-                                <img src="/mobile-assets/updated-faculty-img/Praveena.jpg" alt="Profile image">
-                            </div>
-                            <h3 class="card-name">Ms. Praveena Singha</h3>
-                            <p class="card-designation">Lecturer/Tutor</p>
                         </div>
                     </div>
 
