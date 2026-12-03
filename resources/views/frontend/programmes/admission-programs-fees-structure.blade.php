@@ -8703,7 +8703,7 @@
                                                     <strong style="color: #3c096c;" class="#">Course:
                                                         MPA Art — (Dance) Odissi/Folk/ Sattriya/ Kathak Bharatnatyam</strong>
                                                     <br>
-                                                    <a href="{{ route('programme-mpa-art-dance') }}"
+                                                    <a href="{{ route('programme-mpa-dance') }}"
                                                         class="text-primary"><span style="font-size: 16px;">Duration: 2
                                                             years | Admission Fee:
                                                             60000.00</span></a>
