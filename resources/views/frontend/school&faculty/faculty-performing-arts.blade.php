@@ -552,7 +552,7 @@
                     </div>
                     <div class="board-m-card-mini">
                         <div class="board-m-mini-img">
-                            <img src="/mobile-assets/updated-faculty-img/no-pic.png" alt="">
+                            <img src="/mobile-assets/Baburam Saikia.jpg" alt="">
                         </div>
                         <h4>Baburam Saikia</h4>
                         <!-- <p class="board-m-role">Assistant Professor</p>
