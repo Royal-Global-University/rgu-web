@@ -281,7 +281,17 @@
                             </div>
                             <h3 class="card-name">Ms. Ananya Saha</h3>
                             <p class="card-designation">Assistant Professor</p>
+                        </div>
+                    </div>
 
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="/mobile-assets/updated-faculty-img/Bani-Kumar-Jana.png"
+                                    alt="Profile image">
+                            </div>
+                            <h3 class="card-name">Mr. Bani Kumar Jana</h3>
+                            <p class="card-designation">Assistant Professor</p>
                         </div>
                     </div>
 
@@ -348,6 +358,17 @@
                                     alt="Profile image">
                             </div>
                             <h3 class="card-name"> Ms. Jayita Das</h3>
+                            <p class="card-designation">Assistant Professor</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="/mobile-assets/updated-faculty-img/Jerifa-Sonowal.png"
+                                    alt="Profile image">
+                            </div>
+                            <h3 class="card-name">Ms. Jerifa Sonowal</h3>
                             <p class="card-designation">Assistant Professor</p>
                         </div>
                     </div>

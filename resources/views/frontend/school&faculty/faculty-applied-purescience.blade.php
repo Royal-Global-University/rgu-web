@@ -486,6 +486,17 @@
                     <div class="col-lg-3 col-md-6 mb-4">
                         <div class="card">
                             <div class="card-image">
+                                <img src="mobile-assets/updated-faculty-img/Golam-Mohiuddin.png" alt="Profile image of Dr. Golam Mohiuddin">
+                            </div>
+                            <h3 class="card-name">Dr. Golam Mohiuddin</h3>
+                            <p class="card-designation">Assistant Professor</p>
+                            {{-- <a href="/faculty-debojeet-sahu" class="profile-link">View Profile</a> --}}
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-image">
                                 <img src="mobile-assets/updated-faculty-img/Dr-Nongthombam-Singh.png"
                                     alt="Profile image of Dr. Nongthombam Geetmani Singh">
                             </div>
