@@ -538,8 +538,8 @@
                                 alt="">
                         </div>
                         <h4>Dr. Maitrayee Patar</h4>
-                        <!-- <p class="board-m-role">Assistant Professor</p>
-                    <a href="https://www.rgu.ac/faculty-maitrayee-patar" class="board-m-profile-link">View Profile</a> -->
+                        {{-- <p class="board-m-role">Assistant Professor</p> --}}
+                    <a href="https://www.rgu.ac/faculty-maitrayee-patar" class="board-m-profile-link">View Profile</a>
                     </div>
 
                     <div class="board-m-card-mini">
