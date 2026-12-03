@@ -492,8 +492,8 @@
                             <img src="https://www.rgu.ac/mobile-assets/updated-faculty-img/sattyakee.jpg" alt="">
                         </div>
                         <h4>Sattyakee D'Com Bhuyan</h4>
-                        <!-- <p class="board-m-role">Assistant Professor</p>
-                    <a href="https://www.rgu.ac/faculty-sattyakee-dcom-bhuyan" class="board-m-profile-link">View Profile</a> -->
+                        {{-- <p class="board-m-role">Assistant Professor</p> --}}
+                    <a href="/faculty-sattyakee-dcom-bhuyan" class="board-m-profile-link">View Profile</a>
                     </div>
 
                     <div class="board-m-card-mini">
