@@ -8681,7 +8681,7 @@
                                             <td>
                                                 <p>
                                                     <strong style="color: #1b4332;" class="#">Course:
-                                                        MPA — (Theatre)strong>
+                                                        MPA — (Theatre)</strong>
                                                     <br>
                                                     <a href="{{ route('programme-mpa-theatre') }}"
                                                         class="text-primary"><span style="font-size: 16px;">Duration: 2
@@ -8691,7 +8691,7 @@
                                             </td>
                                             <td>50,000.00</td>
                                             <td>26,500.00</td>
-                                            <td><a href="{{ route('programme-bachelor-of-performing-art-theatre') }}"><button type="button"
+                                            <td><a href="{{ route('programme-mpa-theatre') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
                                         </tr>
