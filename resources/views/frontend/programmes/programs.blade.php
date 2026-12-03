@@ -2226,7 +2226,7 @@
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">Bachelor of Performing Art — (Theatre)
                                             </div>
-                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
                                         </div>
                                     </a>
                                 </div>
@@ -2235,7 +2235,7 @@
                                     <a href="/programme-bachelor-of-performing-art-dance" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">Bachelor of Performing Art — (Dance)</div>
-                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
                                         </div>
                                     </a>
                                 </div>
@@ -2245,6 +2245,36 @@
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">
                                                 Bachelor of Performing Art — (Music)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 4 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="/programme-mpa-theatre" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">MPA — (Theatre)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="/programme-mpa-dance" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">MPA — (Dance)</div>
+                                            <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="/programme-mpa-music" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MPA— (Music)
                                             </div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
                                         </div>

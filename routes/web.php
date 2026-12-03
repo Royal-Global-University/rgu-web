@@ -1177,6 +1177,20 @@ Route::get('/program-bachelor-of-psychology', function () {
     return view('frontend/programmes/program-bachelor-of-psychology');
 })->name('program-bachelor-of-psychology');
 
+
+Route::get('/programme-mpa-dance', function () {
+    return view('frontend/programmes/programme/mpa/programme-mpa-dance');
+})->name('programme-mpa-dance');
+
+Route::get('/programme-mpa-music', function () {
+    return view('frontend/programmes/programme/mpa/programme-mpa-music');
+})->name('programme-mpa-music');
+
+Route::get('/programme-mpa-theatre', function () {
+    return view('frontend/programmes/programme/mpa/programme-mpa-theatre');
+})->name('programme-mpa-theatre');
+
+
 Route::get('/programme-bachelor-of-performing-art-theatre', function () {
     return view('frontend/programmes/programme/RSPA/programme-bachelor-of-performing-art-theatre');
 })->name('programme-bachelor-of-performing-art-theatre');
