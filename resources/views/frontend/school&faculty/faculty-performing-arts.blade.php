@@ -489,7 +489,7 @@
 
                     <div class="board-m-card-mini">
                         <div class="board-m-mini-img">
-                            <img src="/advisor-leadership/Amarjyoti.jpeg" alt="">
+                            <img src="https://media.rgu.ac/advisor-leadership/Amarjyoti.jpeg" alt="">
                         </div>
                         <h4>Prof. (Dr.) Amarjyoti Choudhury</h4>
                         {{-- <p class="board-m-role">Assistant Professor</p> --}}
@@ -552,7 +552,7 @@
                     </div>
                     <div class="board-m-card-mini">
                         <div class="board-m-mini-img">
-                            <img src="/mobile-assets/Baburam Saikia.jpg" alt="">
+                            <img src="/mobile-assets/  Baburam Saikia.jpg" alt="">
                         </div>
                         <h4>Baburam Saikia</h4>
                         <!-- <p class="board-m-role">Assistant Professor</p>
