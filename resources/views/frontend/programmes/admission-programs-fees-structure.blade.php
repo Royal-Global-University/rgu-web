@@ -8680,7 +8680,7 @@
                                             <td>4.</td>
                                             <td>
                                                 <p>
-                                                    <strong style="color: #1b4332;" class="#">Course:
+                                                    <strong style="color: #3c096c;" class="#">Course:
                                                         MPA — (Theatre)</strong>
                                                     <br>
                                                     <a href="{{ route('programme-mpa-theatre') }}"
