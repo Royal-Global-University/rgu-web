@@ -1596,6 +1596,57 @@
     <!-- End Meta Pixel Code -->
 
 
+    <!-- Floating Result Announcements Button -->
+    <style>
+        .rgu-result-floating-btn {
+            position: fixed;
+            bottom: 104px;
+            right: 30px;
+            z-index: 99990;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #e05624;
+            color: #ffffff !important;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.2;
+            padding: 12px 20px;
+            border-radius: 50px;
+            text-decoration: none !important;
+            box-shadow: 0 8px 24px rgba(224, 86, 36, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.85);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+            white-space: nowrap;
+        }
+
+        .rgu-result-floating-btn:hover {
+            background-color: #c8481b;
+            color: #ffffff !important;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px rgba(224, 86, 36, 0.52);
+        }
+
+        .rgu-result-floating-btn:active {
+            transform: scale(0.96);
+        }
+
+        @media (max-width: 767px) {
+            .rgu-result-floating-btn {
+                bottom: 100px;
+                right: 16px;
+                font-size: 12.5px;
+                padding: 10px 15px;
+            }
+        }
+    </style>
+
+    <a href="/new-web/assets/ads/Result.pdf" target="_blank" rel="noopener noreferrer" class="rgu-result-floating-btn"
+        aria-label="Result Announcements 2026-27">
+        <i class="bi bi-file-earmark-pdf-fill" aria-hidden="true"></i>
+        <span>Result Announcements 2026-27</span>
+    </a>
+
     <!-- Popup Overlay -->
     {{-- @include('frontend/components/new-web/popup') --}}
 @endsection
