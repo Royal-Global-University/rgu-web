@@ -1535,7 +1535,7 @@
                                             <td>3.</td>
                                             <td>
                                                 <p>
-                                                    <strong style="color: #1b4332;" class="#">Course: B.Sc. B.Ed. (Middle)</strong>
+                                                    <strong style="color: #1b4332;" class="#">Course: BA B.Ed. (Middle)</strong>
                                                     <br>
                                                     <a href="{{ route('department-rse-bsc-bed-middle') }}"
                                                         class="text-primary"><span style="font-size: 16px;"> Duration: 4
@@ -6128,7 +6128,7 @@
                                             <td>3.</td>
                                             <td>
                                                 <p>
-                                                    <strong style="color: #1b4332;" class="#">Course: B.Sc. B.Ed. (Middle)</strong>
+                                                    <strong style="color: #1b4332;" class="#">Course: BA B.Ed. (Middle)</strong>
                                                     <br>
                                                     <a href="{{ route('department-rse-bsc-bed-middle') }}"
                                                         class="text-primary"><span style="font-size: 16px;"> Duration: 4

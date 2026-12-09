@@ -355,7 +355,7 @@
                         <div class="rgu-educationn-course-header">
 
                             <span>
-                                B.Sc. B.Ed. (Middle)
+                                BA B.Ed. (Middle)
                             </span>
 
 
