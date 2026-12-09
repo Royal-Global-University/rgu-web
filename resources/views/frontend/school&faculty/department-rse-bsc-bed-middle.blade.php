@@ -29,7 +29,7 @@
                 <span class="rgu-bbed-eyebrow">PROGRAMME INFORMATION</span>
 
                 <h2 class="rgu-bbed-title">
-                    B.A. B.Ed - (Middle)
+                    BA B.Ed - (Middle)
                     <span>Duration - 4 years</span>
                 </h2>
 
