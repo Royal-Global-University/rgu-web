@@ -4967,6 +4967,10 @@ Route::get('/faculty-pubika-michong', function () {
 
 // RSAPS Faculty Profile
 
+Route::get('/faculty-golam-mohiuddin', function () {
+    return view('frontend/facultyprofile/rsaps/golam-mohiuddin');
+})->name('faculty-golam-mohiuddin');
+
 Route::get('/faculty-amlan-jyoti-oza', function () {
     return view('frontend/facultyprofile/rsaps/amlan-jyoti-oza');
 })->name('faculty-amlan-jyoti-oza');
