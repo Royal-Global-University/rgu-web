@@ -1,6 +1,13 @@
 document.addEventListener("DOMContentLoaded", () => {
     const newsData = [
         {
+            date: "Guwahati, December 9, 2026",
+            title: "RGU felicitates its Achiever Students",
+            desc: "Royal Global University has felicitated celebrated archer Deepika Kumari, a four-time Olympian and two-time World Championships silver medallist, Arjuna Awardee (2012) and Padma Shri Awardee (2016), as she embarks on an exciting new academic journey with the Bachelor of Commerce (B Com) programme at RGU.",
+            img: "/new-web/assets/media-corner/media/dec/1.jpg",
+            link: "/rgu-felicitates-its-achiever-students",
+        },
+        {
             date: "Guwahati, December 2, 2026",
             title: "Fourth edition of Sabdakalpa features New Zealand poet Dr Christine Chen",
             desc: "The Assam Royal Global University, under the aegis of the Office of the Author in Residence, recently organised the fourth edition of Sabdakalpa, its monthly literary meet, on November 23, featuring an invited lecture by noted New Zealand based poet, translator, editor, and publisher Dr Christine Chen.",

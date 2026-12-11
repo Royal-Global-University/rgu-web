@@ -3379,6 +3379,10 @@ Route::get('/media-corner', function () {
     return view('/frontend/media-corner/media-corner');
 })->name('media-corner');
 
+Route::get('/rgu-felicitates-its-achiever-students', function () {
+    return view('/frontend/media-corner/2026/dec/news1');
+})->name('rgu-felicitates-its-achiever-students');
+
 Route::get('/fourth-edition-of-sabdakalpa-features-new-zealand-poet-dr-christine-chen', function () {
     return view('/frontend/media-corner/2026/nov/news15');
 })->name('fourth-edition-of-sabdakalpa-features-new-zealand-poet-dr-christine-chen');

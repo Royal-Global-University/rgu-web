@@ -47,6 +47,15 @@
                     $newsItems = [
                         [
                             'title' =>
+                                'RGU felicitates its Achiever Students',
+                            'summary' => '',
+                            'date' => 'Guwahati, December 9, 2026:',
+                            'link' =>'/rgu-felicitates-its-achiever-students',
+                            'image' => '/new-web/assets/media-corner/media/dec/1.jpg',
+                            'content' => 'Royal Global University has felicitated celebrated archer Deepika Kumari, a four-time Olympian and two-time World Championships silver medallist, Arjuna Awardee (2012) and Padma Shri Awardee (2016), as she embarks on an exciting new academic journey with the Bachelor of Commerce (B Com) programme at RGU.',
+                        ],
+                        [
+                            'title' =>
                                 'Fourth edition of Sabdakalpa features New Zealand poet Dr Christine Chen',
                             'summary' => '',
                             'date' => 'Guwahati, December 2, 2026:',
