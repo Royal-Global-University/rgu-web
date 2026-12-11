@@ -373,6 +373,7 @@
                             </div>
                             <h3 class="card-name"> Ms. Jayita Das</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-jayita-das" class="profile-link">View Profile</a>
                         </div>
                     </div>
 

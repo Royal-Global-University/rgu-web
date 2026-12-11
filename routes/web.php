@@ -4508,6 +4508,10 @@ Route::get('/faculty-Diksha-Dutta', function () {
 
 //RSP Faculty Profile
 
+Route::get('/faculty-jayita-das', function () {
+    return view('frontend/facultyprofile/rsp/jayita-das');
+})->name('faculty-jayita-das');
+
 Route::get('/faculty-pinku-gogoi', function () {
     return view('frontend/facultyprofile/rsp/pinku-gogoi');
 })->name('faculty-pinku-gogoi');
