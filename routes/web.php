@@ -4508,6 +4508,26 @@ Route::get('/faculty-Diksha-Dutta', function () {
 
 //RSP Faculty Profile
 
+Route::get('/faculty-pinku-gogoi', function () {
+    return view('frontend/facultyprofile/rsp/pinku-gogoi');
+})->name('faculty-pinku-gogoi');
+
+Route::get('/faculty-jerifa-sonowal', function () {
+    return view('frontend/facultyprofile/rsp/jerifa-sonowal');
+})->name('faculty-jerifa-sonowal');
+
+Route::get('/faculty-jahid-akhtar', function () {
+    return view('frontend/facultyprofile/rsp/jahid-akhtar');
+})->name('faculty-jahid-akhtar');
+
+Route::get('/faculty-bani-kumar-jana', function () {
+    return view('frontend/facultyprofile/rsp/bani-kumar-jana');
+})->name('faculty-bani-kumar-jana');
+
+Route::get('/faculty-ananya-saha', function () {
+    return view('frontend/facultyprofile/rsp/ananya-saha');
+})->name('faculty-ananya-saha');
+
 Route::get('/faculty-monawara-begum', function () {
     return view('frontend/facultyprofile/rsp/monawara-begum');
 })->name('faculty-monawara-begum');

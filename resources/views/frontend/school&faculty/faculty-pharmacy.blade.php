@@ -233,7 +233,7 @@
                             </div>
                             <h3 class="card-name">Dr. Pinku Gogoi</h3>
                             <p class="card-designation">Assistant Professor</p>
-                            {{-- <a href="/faculty-monawara-begum" class="profile-link">View Profile</a> --}}
+                            <a href="/faculty-pinku-gogoi" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -281,6 +281,7 @@
                             </div>
                             <h3 class="card-name">Ms. Ananya Saha</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-ananya-saha" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -292,6 +293,7 @@
                             </div>
                             <h3 class="card-name">Mr. Bani Kumar Jana</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-bani-kumar-jana" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -359,6 +361,7 @@
                             </div>
                             <h3 class="card-name">Mr. Jahid Akhtar</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-jahid-akhtar" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -381,6 +384,7 @@
                             </div>
                             <h3 class="card-name">Ms. Jerifa Sonowal</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-jerifa-sonowal" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
