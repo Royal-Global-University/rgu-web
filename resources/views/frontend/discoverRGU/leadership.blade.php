@@ -68,7 +68,7 @@
                         </div>
                         <div class="col-lg-12">
                             <a href="#"><img
-                                    src="public/new-web/assets/leadership/new/l-3-web.png" /></a>
+                                    src="/new-web/assets/leadership/new/l-3-web.png" /></a>
                         </div>
                         {{-- <div class="col-lg-12">
                             <a href="leadership-ankur-pansari"><img
