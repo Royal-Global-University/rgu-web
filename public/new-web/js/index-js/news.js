@@ -2,10 +2,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const newsData = [
         {
             date: "Guwahati, December 9, 2026",
-            title: "RGU felicitates its Achiever Students",
-            desc: "Royal Global University has felicitated celebrated archer Deepika Kumari, a four-time Olympian and two-time World Championships silver medallist, Arjuna Awardee (2012) and Padma Shri Awardee (2016), as she embarks on an exciting new academic journey with the Bachelor of Commerce (B Com) programme at RGU.",
-            img: "/new-web/assets/media-corner/media/dec/1.jpg",
-            link: "/rgu-felicitates-its-achiever-students",
+            title: "Prof. Kandarpa Das Joins Royal Global University as Vice-Chancellor",
+            desc: "Prof. Kandarpa Das has joined The Assam Royal Global University (RGU) as its Vice-Chancellor with effect from today, December 14, 2026.",
+            img: "/new-web/assets/leadership/kandrapa.jpeg",
+            link: "/prof-kandarpa-das-joins-royal-global-university-as-vice-chancellor",
         },
         {
             date: "Guwahati, December 2, 2026",

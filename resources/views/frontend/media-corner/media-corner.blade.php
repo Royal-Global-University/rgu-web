@@ -47,6 +47,15 @@
                     $newsItems = [
                         [
                             'title' =>
+                                'Prof. Kandarpa Das Joins Royal Global University as Vice-Chancellor',
+                            'summary' => '',
+                            'date' => 'Guwahati, December 14, 2026:',
+                            'link' =>'/prof-kandarpa-das-joins-royal-global-university-as-vice-chancellor',
+                            'image' => '/new-web/assets/leadership/kandrapa.jpeg',
+                            'content' => 'Royal Global University has felicitated celebrated archer Deepika Kumari, a four-time Olympian and two-time World Championships silver medallist, Arjuna Awardee (2012) and Padma Shri Awardee (2016), as she embarks on an exciting new academic journey with the Bachelor of Commerce (B Com) programme at RGU.',
+                        ],
+                        [
+                            'title' =>
                                 'RGU felicitates its Achiever Students',
                             'summary' => '',
                             'date' => 'Guwahati, December 9, 2026:',
