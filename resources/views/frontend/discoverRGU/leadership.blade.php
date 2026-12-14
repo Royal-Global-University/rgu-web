@@ -28,7 +28,7 @@
                             <hr>
                             <div class="col-lg-12 pb-5">
                                 <a href="#"><img
-                                        src="/new-web/assets/leadership/vc-mob.png" /></a>
+                                        src="/new-web/assets/leadership/new/l-3-mob.png" /></a>
                             </div>
                             {{--
                             <hr>
@@ -68,7 +68,7 @@
                         </div>
                         <div class="col-lg-12">
                             <a href="#"><img
-                                    src="/new-web/assets/leadership/vc.png" /></a>
+                                    src="public/new-web/assets/leadership/new/l-3-web.png" /></a>
                         </div>
                         {{-- <div class="col-lg-12">
                             <a href="leadership-ankur-pansari"><img
