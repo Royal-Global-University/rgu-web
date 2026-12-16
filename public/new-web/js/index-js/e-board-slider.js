@@ -2,6 +2,14 @@
 
 const eboardData = [
     {
+        img: "/new-web/assets/ads/dec/1.jpeg",
+        alt: "Event 1",
+    },
+    {
+        img: "/new-web/assets/ads/dec/2.jpeg",
+        alt: "Event 1",
+    },
+    {
         img: "/mobile-assets/ads/ads-sir.jpeg",
         alt: "Event 1",
     },
