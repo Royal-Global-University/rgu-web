@@ -8,6 +8,7 @@
 
 @section('content')
 @include('frontend.components.2026.hero')
+@include('frontend.components.2026.journey')
 @include('frontend.components.2026.campus-scenes')
 @include('frontend.components.2026.news')
 @include('frontend.components.2026.facts')

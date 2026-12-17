@@ -1714,6 +1714,8 @@ dialog.search-dialog[open] .search-modal-content {
   visibility: hidden;
   opacity: 0;
 }
+/* Hide and show instantly: iOS (notably in-app browsers like WhatsApp) can leave the 0.25s fade half-drawn as an orange outline. */
+.HomeHeader_header .HomeHeader_apply { transition: none; }
 .HomeHeader_header .HomeHeader_menuButton {
   display: grid;
   place-items: center;
@@ -2872,7 +2874,8 @@ dialog.search-dialog[open] .search-modal-content {
   transition: opacity 0.4s;
 }
 .AutoplayVideo_playing,
-.Hero_video .AutoplayVideo_video {
+.Hero_video .AutoplayVideo_video,
+.Run_video .AutoplayVideo_video {
   opacity: 1;
 }
 
@@ -4883,4 +4886,66 @@ dialog.search-dialog[open] .search-modal-content {
     box-shadow: inset 3px 0 var(--gold);
     color: var(--gold);
   }
+}
+/* Desktop opening (761px and up), ported from the preview: the film, three stacked photos that
+   uncover one another, and a pinned layer (colour wash, sketch, circular reveal, falling headlines)
+   driven by assets/opening-desktop.js. Phones keep the original hero and campus scenes. */
+.Run_run { display: none; }
+@media (min-width: 761px) {
+  #opening, .ScrollScene_chapter { display: none; }
+  .Run_run { position: relative; isolation: isolate; display: block; height: calc(5 * var(--frame)); background: #20315f; color: #fff; }
+  .Run_pin { position: sticky; z-index: 7; top: var(--header-h); height: var(--frame); overflow: hidden; isolation: isolate; pointer-events: none; }
+  .Run_wash { position: absolute; inset: 0; clip-path: inset(100% 0 0); }
+  .Run_ink { position: absolute; inset: 0; opacity: 0; transform-origin: center; }
+  .Run_ink canvas, .Run_lens, .Run_lens img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .Run_ink canvas:nth-child(2) { object-position: center 60%; }
+  .Run_ink canvas:nth-child(3) { object-position: center 28%; }
+  .Run_lens img { transform-origin: 70% 52%; filter: contrast(1.06) saturate(1.1); }
+  .Run_lens::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(17, 36, 71, 0.333), transparent 66%); }
+  .Run_lens:nth-last-child(2) img { object-position: center 60%; filter: grayscale(1) sepia(1) saturate(2.65) hue-rotate(-18deg) contrast(1.13) brightness(0.97); }
+  .Run_lens:nth-last-child(2)::after { background: linear-gradient(90deg, rgba(108, 36, 12, 0.467), transparent 65%), rgba(235, 104, 37, 0.17); }
+  .Run_lens:last-child img { object-position: center 28%; }
+  .Run_drop { position: absolute; inset: 0 auto 0 8%; display: flex; flex-direction: column; justify-content: center; margin: 0; color: #fff; letter-spacing: -0.054em; text-shadow: 0 3px 22px rgba(32, 49, 95, 0.26); font: 900 min(5.5vw, 9svh, 112px) / 0.915 Inter, sans-serif; text-transform: none; }
+  div.Run_drop { visibility: hidden; letter-spacing: -0.053em; font: 800 min(4.68vw, 8svh, 94px) / 0.99 Inter, sans-serif; }
+  .Run_drop span { display: block; white-space: nowrap; will-change: transform, opacity; text-shadow: 0 3px 20px rgba(0, 0, 0, 0.267); }
+  .Run_film { position: absolute; z-index: 5; inset: 0 0 auto; height: var(--frame); overflow: hidden; background: #20315f; }
+  .Run_film .Run_video { position: absolute; inset: 0; }
+  .Run_film::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(105deg, rgba(32, 49, 95, 0.667), transparent 72%); pointer-events: none; }
+  .Run_sheet { position: absolute; z-index: 1; inset: 0 0 auto; height: 100%; }
+  .Run_auditorium { z-index: 3; height: calc(2.35 * var(--frame)); }
+  .Run_questions { z-index: 2; height: calc(3.7 * var(--frame)); }
+  .Run_sheet figure { position: sticky; top: var(--header-h); height: var(--frame); margin: 0; overflow: hidden; isolation: isolate; background: #20315f; }
+  /* loading placeholder: pulses until the photo paints over it */
+  .Run_sheet figure > img, .Run_aud img { background: #1d2f5c; animation: Run_wait 1s ease-in-out infinite alternate; }
+  @keyframes Run_wait { to { background-color: #2a3f73; } }
+  .Run_sheet figure > img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; filter: saturate(1.2) contrast(1.06); }
+  .Run_questions figure > img { filter: grayscale(1) sepia(1) saturate(2.65) hue-rotate(-18deg) contrast(1.13) brightness(0.97); }
+  .Run_answers figure > img { object-position: center 28%; filter: saturate(1.15) contrast(1.08); }
+  .Run_aud { position: absolute; top: 50%; left: 50%; width: max(100%, calc(2 * var(--frame))); aspect-ratio: 2 / 1; transform: translate(-50%, -50%); }
+  .Run_aud img { display: block; width: 100%; height: 100%; object-fit: fill; filter: saturate(1.19); }
+  .Run_crest { position: absolute; top: 26.1%; left: 50%; width: 3.1%; aspect-ratio: 74 / 58; transform: translate(-50%, -50%); background: url(/2026/assets/logo/navy.png) 50% 0 / 523% auto no-repeat; }
+  .Run_sheet figure::before { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--tint); mix-blend-mode: color; opacity: 0.53; pointer-events: none; }
+  .Run_questions figure::before { background: #e96a21; opacity: 0.46; }
+  .Run_sheet figure::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(9, 19, 41, 0.72), transparent 65%), linear-gradient(0deg, rgba(14, 29, 64, 0.86), transparent 34%); }
+  .Run_answers figure::after { background: linear-gradient(90deg, rgba(16, 30, 64, 0.667), transparent 62%), linear-gradient(0deg, #20315f, transparent 42%); }
+  .Run_sheet figcaption { position: absolute; z-index: 3; right: 6%; bottom: 7%; width: min(90%, 710px); color: #fff; text-align: right; text-shadow: 0 2px 12px #20315f; font: 700 clamp(21px, 2vw, 40px) / 1.1 Inter, sans-serif; letter-spacing: -0.035em; }
+  .Run_sheet figcaption p { margin: 10px 0 0; font: 500 clamp(14px, 1.24vw, 24px) / 1.4 Inter, sans-serif; letter-spacing: -0.018em; }
+  .Run_sheet figcaption p span { display: block; }
+  .Run_cta { margin-left: auto; text-shadow: none; }
+}
+@media (min-width: 761px) and (prefers-reduced-motion: reduce) {
+  .Run_wash, div.Run_drop { display: none; }
+}
+/* Phone: Chancellor shows only his title (no university name), with the text centred beside the photo; footer address block centred. */
+@media (max-width: 760px) {
+  .Forest_by > span:nth-of-type(2) { display: none; }
+  .Forest_message { display: flex; flex-direction: column; justify-content: center; }
+  /* Consensio: taller main video, smaller artist cards (about two and a half on screen). */
+  .Festival_stage { aspect-ratio: 4 / 3; }
+  .Festival_films button { flex-basis: 140px; font-size: 14px; }
+  .Festival_films .Festival_still { margin-bottom: 6px; border-radius: 10px; }
+  .HomeFooter_footer div:has(> .HomeFooter_logo) { text-align: center; }
+  .HomeFooter_footer .HomeFooter_logo { display: inline-block; }
+  .HomeFooter_footer .HomeFooter_address { margin-inline: auto; text-align: center; }
+  .HomeFooter_footer .HomeFooter_social { justify-content: center; margin-inline: auto; }
 }

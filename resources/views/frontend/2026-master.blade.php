@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="{{ asset('2026/css/home.css') }}?v={{ filemtime(public_path('2026/css/home.css')) }}">
 @stack('styles')
 <script defer src="{{ asset('2026/js/home.js') }}?v={{ filemtime(public_path('2026/js/home.js')) }}"></script>
+<script defer src="{{ asset('2026/js/opening-desktop.js') }}?v={{ filemtime(public_path('2026/js/opening-desktop.js')) }}"></script>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
