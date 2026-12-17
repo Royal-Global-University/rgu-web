@@ -350,6 +350,7 @@
                             </div>
                             <h3 class="card-name">Mr. Jabin Ahmed</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-jabin-ahmed" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -397,6 +398,7 @@
                             </div>
                             <h3 class="card-name">Ms. Mary Boruah</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-mary-boruah" class="profile-link">View Profile</a>
                         </div>
                     </div>
 
@@ -520,6 +522,7 @@
                             </div>
                             <h3 class="card-name">Mr. Tarik Isphak</h3>
                             <p class="card-designation">Assistant Professor</p>
+                            <a href="/faculty-tarik-isphak" class="profile-link">View Profile</a>
                         </div>
                     </div>
 

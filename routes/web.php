@@ -4512,6 +4512,18 @@ Route::get('/faculty-Diksha-Dutta', function () {
 
 //RSP Faculty Profile
 
+Route::get('/faculty-jabin-ahmed', function () {
+    return view('frontend/facultyprofile/rsp/jabin-ahmed');
+})->name('faculty-jabin-ahmed');
+
+Route::get('/faculty-mary-boruah', function () {
+    return view('frontend/facultyprofile/rsp/mary-boruah');
+})->name('faculty-mary-boruah');
+
+Route::get('/faculty-tarik-isphak', function () {
+    return view('frontend/facultyprofile/rsp/tarik-isphak');
+})->name('faculty-tarik-isphak');
+
 Route::get('/faculty-jayita-das', function () {
     return view('frontend/facultyprofile/rsp/jayita-das');
 })->name('faculty-jayita-das');
@@ -5730,6 +5742,11 @@ Route::get('/faculty-sushmita-hoshi-nongmeikapam', function () {
 Route::get('/faculty-tanjeela-mehboob', function () {
     return view('frontend/facultyprofile/rshss/tanjeela-mehboob');
 })->name('faculty-tanjeela-mehboob');
+
+//RSPA Facuilty Profile
+Route::get('/faculty-rosey-brahma', function () {
+    return view('frontend/facultyprofile/rspa/rosey-brahma');
+})->name('faculty-rosey-brahma');
 
 
 //RSLA Facuilty Profile

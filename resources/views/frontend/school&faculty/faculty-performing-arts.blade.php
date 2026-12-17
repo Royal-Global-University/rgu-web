@@ -528,8 +528,8 @@
                             <img src="/mobile-assets/updated-faculty-img/rosie.JPG" alt="">
                         </div>
                         <h4>Rosey Brahma</h4>
-                        <!-- <p class="board-m-role">Assistant Professor</p>
-                    <a href="" class="board-m-profile-link">View Profile</a> -->
+                        {{-- <p class="board-m-role">Assistant Professor</p> --}}
+                    <a href="/faculty-rosey-brahma" class="board-m-profile-link">View Profile</a>
                     </div>
 
                     <div class="board-m-card-mini">
