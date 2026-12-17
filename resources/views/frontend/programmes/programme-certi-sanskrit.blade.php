@@ -277,7 +277,7 @@
                         <p class="mobile-para1 text-dark">
                         <ol class="text-dark">
                             <li>
-                                Yearly Payment (Rs. - 25000.00)
+                                Yearly Payment (Rs. - 30000.00)
                             </li>
                             <!-- <li>
                         Semester Payment (Rs. - 26500.00)

@@ -203,8 +203,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>140000.00</td>
-                                            <td>71500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programme-bsc-agri') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -221,8 +221,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-msc-agri') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -240,8 +240,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-forestry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -275,8 +275,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Forestry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -316,8 +316,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>170000.00</td>
-                                            <td>86500.00</td>
+                                            <td>180000.00</td>
+                                            <td>91500.00</td>
                                             <td><a href="{{ route('programs-barch') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -374,8 +374,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Physics') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -410,8 +410,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Chemistry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -446,8 +446,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Mathematics') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -467,8 +467,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-physics') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -487,8 +487,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-chemistry') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -508,8 +508,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-mathematics') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -661,8 +661,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>300000.00</td>
-                                            <td>152500.00</td>
+                                            <td>310000.00</td>
+                                            <td>157500.00</td>
                                             <td><a href="{{ route('programs-MBA-Finance') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -679,8 +679,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>200000.00</td>
-                                            <td>101500.00</td>
+                                            <td>210000.00</td>
+                                            <td>106500.00</td>
                                             <td><a href="{{ route('programs-BBA') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -698,8 +698,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>200000.00</td>
-                                            <td>101500.00</td>
+                                            <td>210000.00</td>
+                                            <td>106500.00</td>
                                             <td><a href="{{ route('program-executive-mba') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -760,8 +760,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Psychology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -779,8 +779,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Clinical-Psychology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -818,8 +818,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-Psychology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -838,8 +838,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-Applied-Psychology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -858,8 +858,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>140000.00</td>
+                                            <td>71500.00</td>
                                             <td><a href="{{ route('programs-BSc-clinical-psychology-(Hons)') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -935,8 +935,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Bio-Technology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -972,8 +972,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-Msc-Microbiology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1008,8 +1008,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-msc-food-science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1029,8 +1029,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-bio-technology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1050,8 +1050,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-microbiology') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1070,8 +1070,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-bsc-food-science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1149,8 +1149,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>143000.00</td>
-                                            <td>73000.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-bcom') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -1170,8 +1170,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>163000.00</td>
-                                            <td>83000.00</td>
+                                            <td>170000.00</td>
+                                            <td>86500.00</td>
                                             <td><a href="{{ route('programs-bcom-morning-shift') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1191,8 +1191,8 @@
                                                             years as per NEP | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>140000.00</td>
-                                            <td>71500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-bcom-finance-with-ica') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1323,8 +1323,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MA-J&MC') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -1343,8 +1343,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>115000.00</td>
-                                            <td>59000.00</td>
+                                            <td>120000.00</td>
+                                            <td>61500.00</td>
                                             <td><a href="{{ route('programs-BA-J&MC') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -1378,8 +1378,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Animation-&-Visual-Effects') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1400,8 +1400,8 @@
                                                             years as per NEP | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-animation-visual-effects') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1661,8 +1661,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-mdes-fashion-design') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1681,8 +1681,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-mdes-communication-design') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1701,8 +1701,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-mdes-graphic-design') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1721,8 +1721,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-mdes-product-design') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -1949,8 +1949,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-geography') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -1984,8 +1984,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Geography') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2019,8 +2019,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Geology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2053,8 +2053,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-in-Geoinformatics') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2073,8 +2073,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BSc-Geography') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2092,8 +2092,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-geology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2200,8 +2200,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MTech-CSE-in-Artifical-Intelligence') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2220,8 +2220,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MTech-CSE-in-Internet-of-Things') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2241,8 +2241,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MTech-CE-in-Water-Resources') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2262,8 +2262,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MTech-CE-in-Structural-Engineering') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2283,8 +2283,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MTech-CAD') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2303,8 +2303,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-mtech-ce-cdc') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2323,8 +2323,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>180000.00</td>
-                                            <td>91500.00</td>
+                                            <td>190000.00</td>
+                                            <td>96500.00</td>
                                             <td><a href="{{ route('programs-b-tech-ce') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2343,8 +2343,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>180000.00</td>
-                                            <td>91500.00</td>
+                                            <td>190000.00</td>
+                                            <td>96500.00</td>
                                             <td><a href="{{ route('programs-b-tech-cse') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2363,8 +2363,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>180000.00</td>
-                                            <td>91500.00</td>
+                                            <td>190000.00</td>
+                                            <td>96500.00</td>
                                             <td><a href="{{ route('programs-b-tech-me') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2383,8 +2383,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
+                                            <td>200000.00</td>
                                             <td>101500.00</td>
-                                            <td>2,00,000.00</td>
                                             <td><a
                                                     href="{{ route('program-btech-in-computer-science-and-business-system') }}"><button
                                                         type="button"
@@ -2405,8 +2405,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>180000.00</td>
-                                            <td>91500.00</td>
+                                            <td>190000.00</td>
+                                            <td>96500.00</td>
                                             <td><a href="{{ route('programs-b-tech-artifical-intelligence-ai') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2426,8 +2426,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>180000.00</td>
-                                            <td>91500.00</td>
+                                            <td>190000.00</td>
+                                            <td>96500.00</td>
                                             <td><a href="{{ route('programs-b-tech-lateral-entry') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2528,8 +2528,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-Master-of-Fine-Arts-MFA') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2547,8 +2547,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>75000.00</td>
-                                            <td>39000.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-Bachelor-of-Fine-Arts-BFA') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2644,8 +2644,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             {{-- <td><a href="{{route('programs-b-des-fd-fashion-design')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a> --}}
                                             </td>
@@ -2702,8 +2702,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Economics') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2738,8 +2738,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Sociology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2794,8 +2794,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-Political-Science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -2831,8 +2831,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-History') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2866,8 +2866,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-ma-iks') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2901,8 +2901,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSW') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2919,8 +2919,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BSW') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2939,8 +2939,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-Sociology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -2959,8 +2959,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-Economics') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3001,8 +3001,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-Political-Science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3022,8 +3022,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-History') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3137,8 +3137,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>105000.00</td>
-                                            <td>54000.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-BA-HotelManagement') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3158,8 +3158,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>105000.00</td>
-                                            <td>54000.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-BA-in-Culinary-Arts') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3201,8 +3201,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>105000.00</td>
-                                            <td>54000.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-Bachelor-of-Hotel-Management-BHM') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3242,8 +3242,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-BCA') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3277,8 +3277,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MCA') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3333,8 +3333,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-IT') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3391,8 +3391,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MA-English') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3411,8 +3411,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-BA-English') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3431,8 +3431,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>50000.00</td>
-                                            <td>26500.00</td>
+                                            <td>60000.00</td>
+                                            <td>31500.00</td>
                                             <td><a href="{{ route('programme-ba-assamese') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3467,8 +3467,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>50000.00</td>
-                                            <td>26500.00</td>
+                                            <td>60000.00</td>
+                                            <td>31500.00</td>
                                             <td><a href="{{ route('programme-ma-assamese') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3487,7 +3487,7 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>25,000.00</td>
+                                            <td>30000.00</td>
                                             <td>NA</td>
                                             <td><a href="{{ route('programme-certi-sanskrit') }}"><button
                                                         type="button"
@@ -3530,8 +3530,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>130000.00</td>
-                                            <td>65000.00</td>
+                                            <td>140000.00</td>
+                                            <td>70000.00</td>
                                             <td><a href="{{ route('programs-LLM-Day-Shift') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3551,7 +3551,7 @@
                                                 </p>
                                             </td>
                                             <td>150000.00</td>
-                                            <td>75000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-LLM-Morning-Shift') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3571,8 +3571,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>140000.00</td>
-                                            <td>71500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('program-ba-bba-llb-hons') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3592,8 +3592,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>140000.00</td>
-                                            <td>71500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('program-ba-llb-hons') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3710,8 +3710,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Botany') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3745,8 +3745,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Zoology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3780,8 +3780,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-ForensicScience') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3800,8 +3800,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-MSc-Forestry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3819,8 +3819,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-botany') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3838,8 +3838,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-zoology') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3858,8 +3858,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-forensicScience') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3878,8 +3878,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-forestry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -3920,8 +3920,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>135000.00</td>
-                                            <td>69000.00</td>
+                                            <td>140000.00</td>
+                                            <td>71500.00</td>
                                             <td><a href="{{ route('programs-Bachelor-of-Physiotherapy-BPT') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3939,8 +3939,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>120000.00</td>
-                                            <td>61500.00</td>
+                                            <td>140000.00</td>
+                                            <td>71500.00</td>
                                             <td><a href="{{route('programs-BachelorofPhysiotherapy')}}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3958,8 +3958,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MasterofPhysiotherapyMPT') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -3979,8 +3979,8 @@
                                                             Years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-nutrition&dietetics') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4000,8 +4000,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>113000.00</td>
-                                            <td>58000.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-MSc-Nutrition') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4019,8 +4019,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programs-M-Optometry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4038,8 +4038,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>90000.00</td>
-                                            <td>46500.00</td>
+                                            <td>100000.00</td>
+                                            <td>51500.00</td>
                                             <td><a href="{{ route('programs-b-optometry') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4056,8 +4056,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-b-radio-imaging') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4075,8 +4075,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-b-anaesthesia-ott') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4094,8 +4094,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-b-medical-lab-sc') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4113,8 +4113,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>90000.00</td>
-                                            <td>46500.00</td>
+                                            <td>100000.00</td>
+                                            <td>51500.00</td>
                                             <td><a href="{{ route('programme-b-dialysis-therapy') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4131,8 +4131,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>90000.00</td>
-                                            <td>46500.00</td>
+                                            <td>100000.00</td>
+                                            <td>51500.00</td>
                                             <td><a href="{{ route('programme-b-emergency-care') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4150,8 +4150,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-bsc-food-science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4172,8 +4172,8 @@
                                                             Yrs+1 Yr Internship | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{route('programs-bsc-Medical-technology-bmlt')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4190,8 +4190,8 @@
                                                             Yrs+1 Yr Internship | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{route('programs-b-sc-medicaltechnologybmlt-lateral-entry')}}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4209,8 +4209,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{route('programs-MSc-Medical-Laboratory-MMLT')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4227,8 +4227,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-m-radio-imaging') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4246,8 +4246,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-m-anaesthesia-ott') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4265,8 +4265,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-m-dialysis-therapy') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4283,8 +4283,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{ route('programme-m-emergency-care') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4318,8 +4318,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-msc-food-science') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4337,8 +4337,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programme-m-medical-lab-sc') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4356,8 +4356,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{route('programs-Technology-OTT')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4374,8 +4374,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>100000.00</td>
-                                            <td>51500.00</td>
+                                            <td>110000.00</td>
+                                            <td>56500.00</td>
                                             <td><a href="{{route('programs-b-sc-radiography')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4392,8 +4392,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>90000</td>
-                                            <td>46500.00</td>
+                                            <td>100000.00</td>
+                                            <td>51500.00</td>
                                             <td><a href="{{route('programs-bsc-in-emergency')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4453,8 +4453,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>200000.00</td>
-                                            <td>101500.00</td>
+                                            <td>210000.00</td>
+                                            <td>106500.00</td>
                                             <td><a href="{{ route('programs-BSc-Nursing') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4552,8 +4552,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>173000.00</td>
-                                            <td>88000.00</td>
+                                            <td>180000.00</td>
+                                            <td>91500.00</td>
                                             <td><a href="{{ route('programs-b-pharm') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4590,8 +4590,8 @@
                                                             years | Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>145000.00</td>
-                                            <td>74500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-M-Pharm-Pharmaceutical') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4610,8 +4610,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>145000.00</td>
-                                            <td>74500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-M-Pharm-Pharmaceutics') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4630,8 +4630,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>145000.00</td>
-                                            <td>74500.00</td>
+                                            <td>150000.00</td>
+                                            <td>76500.00</td>
                                             <td><a href="{{ route('programs-M-Pharm-Pharmacognosy') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4810,8 +4810,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>50000.00</td>
-                                            <td>26500.00</td>
+                                            <td>80000.00</td>
+                                            <td>41500.00</td>
                                             <td><a href="{{ route('programme-rspes-bpes') }}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4889,8 +4889,8 @@
                                                             Admission Fee: 60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-b-sc-ba-travel') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4910,8 +4910,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{ route('programs-Master-Travel&Tourism') }}"><button
                                                         type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
@@ -4929,8 +4929,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>85000.00</td>
-                                            <td>43500.00</td>
+                                            <td>90000.00</td>
+                                            <td>46500.00</td>
                                             <td><a href="{{route('programs-Bachelor-Travel')}}"><button type="button"
                                                         class="btn btn-primary btn-sm custom-details-btn">Details</button></a>
                                             </td>
@@ -4969,8 +4969,8 @@
                                                             60000.00</span></a>
                                                 </p>
                                             </td>
-                                            <td>125000.00</td>
-                                            <td>64500.00</td>
+                                            <td>130000.00</td>
+                                            <td>66500.00</td>
                                             <td><a><button type="button" disabled
                                                         class="btn btn-secondary btn-sm custom-details-btn">Details</button></a>
                                             </td>
