@@ -1676,6 +1676,11 @@
                 link: "/programs-MSc-Bio-Technology"
             },
             {
+                title: "M.Sc. - Biotechnology (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-biotechnology"
+            },
+            {
                 title: "B.Sc. - Biotechnology | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-b-sc-bio-technology"

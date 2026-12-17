@@ -1634,6 +1634,11 @@
                 duration: "2 Years",
                 link: "/programme-msc-food-science"
             },
+            {
+                title: "M.Sc. – Food Science & Technology (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-food-science-and-technology-rsmas"
+            },
 
             {
                 title: "Bachelor – Nutrition and Dietetics",

@@ -2399,6 +2399,11 @@
                 link: "/programs-MA-History"
             },
             {
+                title: "MA History (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-history"
+            },
+            {
                 title: "BA History | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-BA-History"

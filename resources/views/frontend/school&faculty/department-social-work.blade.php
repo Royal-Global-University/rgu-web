@@ -1737,6 +1737,11 @@
                 link: "/programs-MSW"
             },
             {
+                title: "Master of Social Work (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msw"
+            },
+            {
                 title: "Bachelor of Social Work | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-BSW"

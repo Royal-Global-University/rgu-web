@@ -1658,6 +1658,11 @@
                 link: "/programs-MA-Economics"
             },
             {
+                title: "M.A. Economics (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-economics"
+            },
+            {
                 title: "B.A. Economics | Honours / Honours with Research",
                 duration: "4 Years",
                 link: "/programs-BA-Economics"

@@ -1670,6 +1670,11 @@
                 link: "/programs-MSc-Geology"
             },
             {
+                title: "M.Sc. - Geology (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-geology"
+            },
+            {
                 title: "B.sc. - Geology | Honours / Honours with Research",
                 duration: "4 Years",
                 link: "/programs-b-sc-geology"

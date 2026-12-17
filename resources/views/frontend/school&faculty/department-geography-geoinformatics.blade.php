@@ -1750,14 +1750,29 @@
                     link: "/programs-MA-Geography"
                 },
                 {
+                    title: "M.A. Geography (1 Year)",
+                    duration: "1 Year",
+                    link: "/programme-one-year-ma-geography"
+                },
+                {
                     title: "M.Sc. Geography",
                     duration: "2 years",
                     link: "/programs-MSc-geography"
                 },
                 {
+                    title: "M.Sc. Geography (1 Year)",
+                    duration: "1 Year",
+                    link: "/programme-one-year-msc-geography"
+                },
+                {
                     title: "M.Sc. Geoinformatics",
                     duration: "2 years",
                     link: "/programs-MSc-in-Geoinformatics"
+                },
+                {
+                    title: "M.Sc. Geoinformatics (1 Year)",
+                    duration: "1 Year",
+                    link: "/programme-one-year-msc-geoinformatics"
                 },
                 {
                     title: "B.A./B.Sc. Geography | Honours / Honours with Research",

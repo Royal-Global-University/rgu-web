@@ -1985,6 +1985,11 @@
                 link: "/programs-MA-Political-Science"
             },
             {
+                title: "MA Political Science (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-political-science"
+            },
+            {
                 title: "BA Political Science | Honours/ Honours with Research",
                 duration: "4 Years",
                 link: "/programs-BA-Political-Science"
@@ -2005,9 +2010,19 @@
                 link: "/programme-ma-international-relations"
             },
             {
+                title: "MA International Relations (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-international-relations"
+            },
+            {
                 title: "MA Gender Studies",
                 duration: "2 Years",
                 link: "/programme-ma-gender-studies"
+            },
+            {
+                title: "MA Gender Studies (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-gender-studies"
             }
         ];
 

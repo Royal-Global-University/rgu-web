@@ -1715,6 +1715,11 @@
                 link: "/programs-MA-English"
             },
             {
+                title: "MA English (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-english"
+            },
+            {
                 title: "BA English | Honours / Honours with Research",
                 duration: "4 years",
                 link: "/programs-MA-English"

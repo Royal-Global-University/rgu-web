@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170">
+ <defs><pattern id="dot" width="3.3" height="3.3" patternUnits="userSpaceOnUse"><circle cx="1.65" cy="1.65" r="1.29" fill="#132654"/></pattern>
+ <pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".94" fill="#132654"/></pattern></defs>
+ <style>path,circle,g,rect{stroke-linejoin:round;stroke-linecap:round}.hand{transform-origin:105px 118px;animation:move 3.6s ease-in-out infinite}.head{transform-origin:93px 75px;animation:nod 3.6s ease-in-out infinite}.trace{stroke-dasharray:160;animation:draw 3.6s ease-in-out infinite}.scan{animation:scan 3s ease-in-out infinite}
+ @keyframes move{0%,100%{transform:rotate(0)}30%{transform:rotate(-14deg)}65%{transform:rotate(4deg)}}
+ @keyframes nod{50%{transform:rotate(-6deg)}}@keyframes draw{0%{stroke-dashoffset:160}72%,100%{stroke-dashoffset:0}}@keyframes scan{50%{transform:translateY(6px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+ <g fill="none" stroke="#132654" stroke-width="1.6" stroke-dasharray=".1 5" opacity=".54"><circle cx="126" cy="94" r="88"/><circle cx="126" cy="94" r="79"/></g>
+ <g fill="url(#dot)" stroke="#132654" stroke-width="1.6">
+ <path d="M46 158Q43 102 60 86L81 73L101 81Q123 92 126 158Z"/>
+ <path d="M62 88L82 112L88 92L102 105L104 83L86 72Z" fill="#f5c24f"/>
+ <g class="head"><g transform="rotate(-9 93 75)">
+ <path d="M87 60Q63 49 75 23L66 20Q80 18 89 8L88 15Q117 0 130 29L121 36L92 47Z" stroke="none"/>
+ <path d="M77 75L84 54C73 17 115 12 120 40L120 48L125 55L120 56Q119 72 111 70L103 68L99 83L88 92Z" fill="#f5c24f"/>
+ <path d="M82 56C57 21 108 5 123 33L116 36L112 31L103 44L98 49Q91 40 90 52L94 58L82 65Z"/>
+ <path d="M101 66L111 70L102 75Z" fill="#132654" stroke="none"/><path d="M112 46h4m-1 4h.6m2 11h2M94 51l2 2" fill="none"/>
+ </g></g>
+ <path d="M27 159H237" stroke-width="2.5"/>
+ 
+ <rect x="138" y="27" width="105" height="84" rx="4" fill="#f5c24f"/>
+ <path d="M181 113L166 158M201 113L216 158M133 24H248" stroke-width="4"/>
+ <path d="M164 96V84H176V96ZM187 96V72H199V96ZM210 96V57H222V96Z" stroke="none"/>
+ <path class="trace" d="M150 77L174 54L192 61L222 38H210M222 38V50" stroke-width="3" fill="none"/>
+ <g class="hand"><path d="M87 95L116 112L142 83L144 74L148 70L148 79L164 68L166 72L155 87L122 132Q116 138 74 112" fill="#f5c24f"/>
+ <path d="M87 95L116 112L135 91L148 101L122 132Q116 138 74 112"/><path d="M68 113L89 123L100 98Q69 75 68 113Z" fill="url(#shade)"/></g></g></svg>

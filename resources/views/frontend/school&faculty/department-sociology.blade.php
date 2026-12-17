@@ -1898,6 +1898,11 @@
                 link: "/programs-MA-Sociology"
             },
             {
+                title: "Master of Arts - Sociology (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-ma-sociology"
+            },
+            {
                 title: "Bachelor of Arts - Sociology | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-BA-Sociology"

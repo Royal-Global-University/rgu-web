@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170">
+ <defs><pattern id="dot" width="3.3" height="3.3" patternUnits="userSpaceOnUse"><circle cx="1.65" cy="1.65" r="1.29" fill="#fff9ec"/></pattern>
+ <pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".94" fill="#fff9ec"/></pattern></defs>
+ <style>path,circle,g,rect{stroke-linejoin:round;stroke-linecap:round}.hand{transform-origin:105px 118px;animation:move 3.6s ease-in-out infinite}.head{transform-origin:93px 75px;animation:nod 3.6s ease-in-out infinite}.trace{stroke-dasharray:160;animation:draw 3.6s ease-in-out infinite}.scan{animation:scan 3s ease-in-out infinite}
+ @keyframes move{0%,100%{transform:rotate(0)}30%{transform:rotate(-6deg)}65%{transform:rotate(3deg)}}
+ @keyframes nod{50%{transform:rotate(5deg)}}@keyframes draw{0%{stroke-dashoffset:160}72%,100%{stroke-dashoffset:0}}@keyframes scan{50%{transform:translateY(6px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+ <g fill="none" stroke="#fff9ec" stroke-width="1.6" stroke-dasharray=".1 5" opacity=".54"><circle cx="126" cy="94" r="88"/><circle cx="126" cy="94" r="79"/></g>
+ <g fill="url(#dot)" stroke="#fff9ec" stroke-width="1.6">
+ <path d="M46 158Q43 102 60 86L81 73L101 81Q123 92 126 158Z"/>
+ <path d="M62 88L82 112L88 92L102 105L104 83L86 72Z" fill="#20315f"/>
+ <g class="head"><g transform="rotate(15 93 75)">
+ <path d="M70 57Q48 40 64 27Q75 13 91 25Q106 37 88 53Q66 57 65 87L42 104Q62 85 53 66Z" stroke="none"/>
+ <path d="M77 75L84 54C73 17 115 12 120 40L120 48L125 55L120 56Q119 72 111 70L103 68L99 83L88 92Z" fill="#20315f"/>
+ <path d="M82 56C57 21 108 5 123 33L116 36L112 31L103 44L98 49Q91 40 90 52L94 58L82 65Z"/>
+ <path d="M101 66L111 70L102 75Z" fill="#fff9ec" stroke="none"/><path d="M112 46h4m-1 4h.6m2 11h2M94 51l2 2" fill="none"/>
+ </g></g>
+ <path d="M27 159H237" stroke-width="2.5"/>
+ 
+ <path d="M187 153L209 91H143L122 153Z" fill="url(#shade)"/><path d="M110 155H202" stroke-width="5"/>
+ <path class="trace" d="M148 137L156 119L165 130L176 107L186 121" fill="none" stroke="#f6bd44" stroke-width="3"/>
+ <g class="hand"><path d="M82 111L106 135L142 122L148 113L159 115L161 123L148 132L104 155Q97 156 67 128" fill="#20315f"/><path d="M82 111L106 135L137 124L141 136L104 155Q97 156 67 128" fill="url(#dot)"/><path d="M140 100L156 130" stroke="#f6bd44" stroke-width="3"/></g>
+ <path d="M58 123L88 103Q78 76 60 95Z"/>
+ <path d="M168 58l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#f6bd44" stroke="none"/>
+ </g></svg>

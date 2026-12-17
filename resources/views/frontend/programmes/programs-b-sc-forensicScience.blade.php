@@ -302,10 +302,7 @@
                         <p class="mobile-para1 text-dark">
 
                         <p class="text-dark">
-                            10+2 in science stream or equivalent from a recognized Board/ Council with Physics, Chemistry,
-                            Mathematics/Biology
-                            as compulsory subjects and with minimum 45% marks in aggregate (5% relaxation to SC/ST/OBC -
-                            Non-Creamy Layer)
+                            10+2 in the Science stream from a recognised Board/Council, with a minimum of 45% marks or equivalent grade (5% relaxation for SC/ST/OBC – Non-Creamy Layer candidates).
                         </p>
 
                         <h2 class="mobile-headd3 fw-bold" style="color: #27467A;">

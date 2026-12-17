@@ -1466,6 +1466,11 @@
                 link: "/programs-MSc-Chemistry"
             },
             {
+                title: "M.Sc. - Chemistry (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-chemistry"
+            },
+            {
                 title: "B.Sc. - Chemistry | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-b-sc-chemistry"

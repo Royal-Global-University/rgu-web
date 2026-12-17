@@ -99,6 +99,24 @@
                                     </td>
                                 </tr>
 
+                                <tr class="align-middle">
+                                    <td>2.</td>
+                                    <td>
+                                        <p class="para1">
+                                            <strong style="color: #023e8a;" class="#">M.A. - Indian Knowledge System (IKS) (1 Year)</strong>
+                                        </p>
+
+                                    </td>
+                                    <td class="para1">
+                                        1 Year
+                                    </td>
+                                    <td>
+                                        <a target="_blank" href="/programme-one-year-ma-indian-knowledge-system-iks"><button type="button"
+                                                style="background-color: #FF9A1E; color: #fff;"
+                                                class="btn btn-md custom-details-btn fw-bold">Details</button></a>
+                                    </td>
+                                </tr>
+
                             </tbody>
                         </table>
                     </div>
@@ -444,6 +462,24 @@
                                     </td>
                                     <td>
                                         <a target="_blank" href="program-ma-IKS"><button type="button"
+                                                style="background-color: #FF9A1E; color: #fff;"
+                                                class="btn btn-md custom-details-btn fw-bold">Details</button></a>
+                                    </td>
+                                </tr>
+
+                                <tr class="align-middle">
+                                    <td>2.</td>
+                                    <td>
+                                        <p class="para1">
+                                            <strong style="color: #023e8a;" class="#">M.A. - Indian Knowledge System (IKS) (1 Year)</strong>
+                                        </p>
+
+                                    </td>
+                                    <td class="para1">
+                                        1 Year
+                                    </td>
+                                    <td>
+                                        <a target="_blank" href="/programme-one-year-ma-indian-knowledge-system-iks"><button type="button"
                                                 style="background-color: #FF9A1E; color: #fff;"
                                                 class="btn btn-md custom-details-btn fw-bold">Details</button></a>
                                     </td>

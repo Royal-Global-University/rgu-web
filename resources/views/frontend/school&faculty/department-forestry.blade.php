@@ -1623,6 +1623,11 @@
                 link: "/programs-MSc-Forestry"
             },
             {
+                title: "M.Sc. - Forestry (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-forestry"
+            },
+            {
                 title: "B.Sc. - Forestry",
                 duration: "4 Years",
                 link: "/programs-b-sc-forestry"

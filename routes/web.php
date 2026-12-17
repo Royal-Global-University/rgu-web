@@ -20,7 +20,7 @@ use App\Http\Controllers\FacultyController;
 */
 
 Route::get('/', function () {
-    return view('index');
+    return view('index-our');
 });
 
 Route::get('/test', function () {

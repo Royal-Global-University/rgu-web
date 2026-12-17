@@ -1430,6 +1430,11 @@
                 link: "/programs-MSc-Mathematics"
             },
             {
+                title: "M.Sc. - Mathematics (1 Year)",
+                duration: "1 Year",
+                link: "/programme-one-year-msc-mathematics"
+            },
+            {
                 title: "B.Sc. - Mathematics | Honours / Honours with Research",
                 duration: "4 years as per NEP",
                 link: "/programs-b-sc-mathematics"
