@@ -1,7 +1,7 @@
     <!-- = Hero -->
     <section id="opening" class="Hero_hero" aria-labelledby="opening-title">
       <div class="AutoplayVideo_frame Hero_video"><picture><img src="/2026/assets/video/hero.webp" alt=""/></picture>
-        <video src="/2026/assets/video/hero.mp4" poster="/2026/assets/video/hero.webp" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Students at Royal" class="AutoplayVideo_video AutoplayVideo_playing">
+        <video src="/2026/assets/video/hero.mp4?v=2" poster="/2026/assets/video/hero.webp" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Students at Royal" class="AutoplayVideo_video AutoplayVideo_playing">
         </video>
       </div>
       <div class="Hero_copy">
