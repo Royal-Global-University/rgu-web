@@ -6140,7 +6140,134 @@ Route::get('/programme-m-radio-imaging', function () {
 })->name('programme-m-radio-imaging');
 
 
-//Dept Events
+//one-year
+Route::get('/programme-one-year-ma-sociology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-sociology');
+})->name('programme-one-year-ma-sociology');
+
+Route::get('/programme-one-year-ma-assamese', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-assamese');
+})->name('programme-one-year-ma-assamese');
+
+Route::get('/programme-one-year-ma-economics', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-economics');
+})->name('programme-one-year-ma-economics');
+
+Route::get('/programme-one-year-ma-english', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-english');
+})->name('programme-one-year-ma-english');
+
+Route::get('/programme-one-year-ma-gender-studies', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-gender-studies');
+})->name('programme-one-year-ma-gender-studies');
+
+Route::get('/programme-one-year-ma-geography', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-geography');
+})->name('programme-one-year-ma-geography');
+
+Route::get('/programme-one-year-ma-history', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-history');
+})->name('programme-one-year-ma-history');
+
+Route::get('/programme-one-year-ma-indian-knowledge-system-iks', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-indian-knowledge-system-iks');
+})->name('programme-one-year-ma-indian-knowledge-system-iks');
+
+Route::get('/programme-one-year-ma-international-relations', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-international-relations');
+})->name('programme-one-year-ma-international-relations');
+
+Route::get('/programme-one-year-ma-j-and-mc', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-j-and-mc');
+})->name('programme-one-year-ma-j-and-mc');
+
+Route::get('/programme-one-year-ma-political-science', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-political-science');
+})->name('programme-one-year-ma-political-science');
+
+Route::get('/programme-one-year-ma-psychology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-ma-psychology');
+})->name('programme-one-year-ma-psychology');
+
+Route::get('/programme-one-year-mca', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-mca');
+})->name('programme-one-year-mca');
+
+Route::get('/programme-one-year-mcom', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-mcom');
+})->name('programme-one-year-mcom');
+
+Route::get('/programme-one-year-mlibisc', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-mlibisc');
+})->name('programme-one-year-mlibisc');
+
+Route::get('/programme-one-year-msc-animation-and-visual-effects', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-animation-and-visual-effects');
+})->name('programme-one-year-msc-animation-and-visual-effects');
+
+Route::get('/programme-one-year-msc-biotechnology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-biotechnology');
+})->name('programme-one-year-msc-biotechnology');
+
+Route::get('/programme-one-year-msc-botany', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-botany');
+})->name('programme-one-year-msc-botany');
+
+Route::get('/programme-one-year-msc-chemistry', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-chemistry');
+})->name('programme-one-year-msc-chemistry');
+
+Route::get('/programme-one-year-msc-food-science-and-technology-rsbsc', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-food-science-and-technology-rsbsc');
+})->name('programme-one-year-msc-food-science-and-technology-rsbsc');
+
+Route::get('/programme-one-year-msc-food-science-and-technology-rsmas', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-food-science-and-technology-rsmas');
+})->name('programme-one-year-msc-food-science-and-technology-rsmas');
+
+Route::get('/programme-one-year-msc-forensic-science', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-forensic-science');
+})->name('programme-one-year-msc-forensic-science');
+
+Route::get('/programme-one-year-msc-forestry', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-forestry');
+})->name('programme-one-year-msc-forestry');
+
+Route::get('/programme-one-year-msc-geography', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-geography');
+})->name('programme-one-year-msc-geography');
+
+Route::get('/programme-one-year-msc-geoinformatics', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-geoinformatics');
+})->name('programme-one-year-msc-geoinformatics');
+
+Route::get('/programme-one-year-msc-geology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-geology');
+})->name('programme-one-year-msc-geology');
+
+Route::get('/programme-one-year-msc-it', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-it');
+})->name('programme-one-year-msc-it');
+
+Route::get('/programme-one-year-msc-mathematics', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-mathematics');
+})->name('programme-one-year-msc-mathematics');
+
+Route::get('/programme-one-year-msc-microbiology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-microbiology');
+})->name('programme-one-year-msc-microbiology');
+
+Route::get('/programme-one-year-msc-physics', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-physics');
+})->name('programme-one-year-msc-physics');
+
+Route::get('/programme-one-year-msc-zoology', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msc-zoology');
+})->name('programme-one-year-msc-zoology');
+
+Route::get('/programme-one-year-msw', function () {
+    return view('frontend/programmes/programme/one-year/program-one-year-msw');
+})->name('programme-one-year-msw');
 
 //rsp events
 Route::get('/rsp-events-npw-2025', function () {

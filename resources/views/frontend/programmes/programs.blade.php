@@ -356,6 +356,17 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-forestry') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Forestry (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-Forestry" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. - Forestry</div>
@@ -408,6 +419,17 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-physics') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. – Physics (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-Physics" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. – Physics</div>
@@ -417,10 +439,32 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-chemistry') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. – Chemistry (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-Chemistry" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. – Chemistry</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-mathematics') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. – Mathematics (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -569,6 +613,17 @@
                         <div class="accordion-body">
                             <div class="row g-3">
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-psychology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA - Psychology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MA-Psychology" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.A. Psychology</div>
@@ -643,6 +698,17 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-biotechnology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Biotechnology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-Bio-Technology" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. Biotechnology</div>
@@ -652,10 +718,32 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-microbiology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Microbiology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-Msc-Microbiology" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. Microbiology</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-food-science-and-technology-rsbsc') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Food Science &amp; Technology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -714,6 +802,17 @@
                         <div class="accordion-body">
                             <div class="row g-3">
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-mcom') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Com. (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MCom" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Com</div>
@@ -767,10 +866,32 @@
                         <div class="accordion-body">
                             <div class="row g-3">
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-j-and-mc') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA - J &amp; MC (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MA-J&MC" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.A. J&amp;MC</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-animation-and-visual-effects') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Animation and Visual Effects (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1053,10 +1174,32 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-geography') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Geography (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-geography" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. Geography</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-geography') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA Geography (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1071,10 +1214,32 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-geoinformatics') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Geoinformatics (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="programs-MSc-in-Geoinformatics" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. in Geoinformatics</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-geology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Geology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1354,12 +1519,34 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-indian-knowledge-system-iks') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA - Indian Knowledge System (IKS) (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-ma-iks" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">
                                                 M.A. – Indian Knowledge System (IKS)
                                             </div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-economics') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA Economics (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1374,10 +1561,32 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-sociology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA Sociology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MA-Sociology" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.A. – Sociology</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msw') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MSW (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1403,12 +1612,34 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-political-science') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA Political Science (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MA-Political-Science" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">
                                                 M.A. – Political Science
                                             </div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-history') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA History (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1493,12 +1724,34 @@
                                 </div>
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-international-relations') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA International Relations (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programme-ma-international-relations" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">MA International Relations</div>
                                             <div class="rgu-program-card-duration">
                                                 Duration: 2 Years
                                             </div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-gender-studies') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA Gender Studies (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1594,10 +1847,32 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-mca') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MCA (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MCA" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">MCA</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-it') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. (IT) (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1651,10 +1926,32 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-english') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA - English (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MA-English" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">MA - English</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-ma-assamese') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                MA - Assamese (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1775,6 +2072,17 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-mlibisc') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Lib.I.Sc. (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-Master-of-Library&Information-Sciences" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">Master of Library & Information Science
@@ -1802,10 +2110,32 @@
                             <div class="row g-3">
 
                                 <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-botany') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Botany (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
                                     <a href="/programs-MSc-Botany" class="rgu-program-link">
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. Botany</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-zoology') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Zoology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -1824,6 +2154,17 @@
                                         <div class="rgu-program-card">
                                             <div class="rgu-program-card-title">M.Sc. – Forestry</div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-forensic-science') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Forensic Science (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
@@ -2075,6 +2416,17 @@
                                                 Masters of Advanced Care Paramedic
                                             </div>
                                             <div class="rgu-program-card-duration">Duration: 2 Years</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <a href="{{ route('programme-one-year-msc-food-science-and-technology-rsmas') }}" class="rgu-program-link">
+                                        <div class="rgu-program-card">
+                                            <div class="rgu-program-card-title">
+                                                M.Sc. Food Science &amp; Technology (1 Year)
+                                            </div>
+                                            <div class="rgu-program-card-duration">Duration: 1 Year</div>
                                         </div>
                                     </a>
                                 </div>
