@@ -16,9 +16,9 @@
 <!-- Copies on any other address (previews) stay out of search results. -->
 <script>if(!/(^|\.)rgu\.ac$/.test(location.hostname))document.head.insertAdjacentHTML('beforeend','<meta name="robots" content="noindex">')</script>
 <link rel="preload" as="image" href="/2026/assets/logo/navy.png"/>
-<link rel="stylesheet" href="{{ asset('2026/css/home.css') }}">
+<link rel="stylesheet" href="{{ asset('2026/css/home.css') }}?v={{ filemtime(public_path('2026/css/home.css')) }}">
 @stack('styles')
-<script defer src="{{ asset('2026/js/home.js') }}"></script>
+<script defer src="{{ asset('2026/js/home.js') }}?v={{ filemtime(public_path('2026/js/home.js')) }}"></script>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;

@@ -2871,7 +2871,8 @@ dialog.search-dialog[open] .search-modal-content {
   opacity: 0;
   transition: opacity 0.4s;
 }
-.AutoplayVideo_playing {
+.AutoplayVideo_playing,
+.Hero_video .AutoplayVideo_video {
   opacity: 1;
 }
 

@@ -23,6 +23,10 @@ Route::get('/', function () {
     return view('index');
 });
 
+Route::get('/index-our', function () {
+    return view('index-our');
+});
+
 Route::get('/test', function () {
     return view('test');
 });
