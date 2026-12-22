@@ -47,6 +47,15 @@
                     $newsItems = [
                         [
                             'title' =>
+                                'RGU hosts National Seminar on Integrated Teacher Education Programme',
+                            'summary' => '',
+                            'date' => 'Guwahati, December 22, 2026:',
+                            'link' => '/rgu-hosts-national-seminar-on-integrated-teacher-education-programme',
+                            'image' => '/new-web/assets/media-corner/media/dec/22/WhatsApp Image 2026-12-22 at 2.52.35 PM.jpeg',
+                            'content' => 'With a vision to advance teacher education, The Assam Royal Global University (RGU) today hosted a one-day seminar that brought together distinguished educationists and academic leaders to deliberate on the Integrated Teacher Education Programme (ITEP), strategic curriculum frameworks and innovative practices in higher education.',
+                        ],
+                        [
+                            'title' =>
                                 'Prof. Kandarpa Das Joins Royal Global University as Vice-Chancellor',
                             'summary' => '',
                             'date' => 'Guwahati, December 14, 2026:',

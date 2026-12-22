@@ -1,11 +1,18 @@
 @php
     $newsStories = [
         [
+            'title' => 'RGU hosts National Seminar on Integrated Teacher Education Programme',
+            'date' => 'December 22, 2026',
+            'description' => 'With a vision to advance teacher education, The Assam Royal Global University (RGU) today hosted a one-day seminar that brought together distinguished educationists and academic leaders to deliberate on the Integrated Teacher Education Programme (ITEP), strategic curriculum frameworks and innovative practices in higher education.',
+            'image' => '/new-web/assets/media-corner/media/dec/22/WhatsApp Image 2026-12-22 at 2.52.35 PM.jpeg',
+            'href' => 'https://www.rgu.ac/rgu-hosts-national-seminar-on-integrated-teacher-education-programme',
+        ],
+        [
             'title' => 'Prof. Kandarpa Das Joins Royal Global University as Vice-Chancellor',
             'date' => 'December 14, 2026',
-            'description' => 'Royal Global University has felicitated celebrated archer Deepika Kumari, a four-time Olympian and two-time World Championships silver medallist, Arjuna Awardee (2012) and Padma Shri Awardee (2016), as she embarks on an exciting new academic journey with the Bachelor of Commerce (B Com) programme at RGU.',
+            'description' => 'Prof. Kandarpa Das has joined The Assam Royal Global University (RGU) as its Vice-Chancellor with effect from today, December 14, 2026. Prof. Das was formally welcomed by the Chancellor, Dr Ashok Kumar Pansari, Pro Chancellor Mr Ankur Pansari, and other senior university officials at a simple ceremony held at the Vice-Chancellor’s Office on the university campus.',
             'image' => '/new-web/assets/leadership/kandrapa.jpeg',
-            'href' => 'https://www.rgu.ac/rgu-felicitates-its-achiever-students',
+            'href' => 'https://www.rgu.ac/prof-kandarpa-das-joins-royal-global-university-as-vice-chancellor',
         ],
         [
             'title' => 'RGU welcomes Olympian Deepika Kumari to its B.Com programme',

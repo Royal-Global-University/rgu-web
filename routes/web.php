@@ -3383,6 +3383,10 @@ Route::get('/media-corner', function () {
     return view('/frontend/media-corner/media-corner');
 })->name('media-corner');
 
+Route::get('/rgu-hosts-national-seminar-on-integrated-teacher-education-programme', function () {
+    return view('/frontend/media-corner/2026/dec/news3');
+})->name('rgu-hosts-national-seminar-on-integrated-teacher-education-programme');
+
 Route::get('/prof-kandarpa-das-joins-royal-global-university-as-vice-chancellor', function () {
     return view('/frontend/media-corner/2026/dec/news2');
 })->name('prof-kandarpa-das-joins-royal-global-university-as-vice-chancellor');
