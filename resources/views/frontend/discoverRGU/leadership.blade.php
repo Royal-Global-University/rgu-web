@@ -27,7 +27,7 @@
                             </div>
                             <hr>
                             <div class="col-lg-12 pb-5">
-                                <a href="#"><img
+                                <a href="/leadership-vice-chancellor"><img
                                         src="/new-web/assets/leadership/new/l-3-web.png" /></a>
                             </div>
                             {{--
@@ -67,7 +67,7 @@
                                     src="/new-web/assets/leadership/2.png" /></a>
                         </div>
                         <div class="col-lg-12">
-                            <a href="#"><img
+                            <a href="/leadership-vice-chancellor"><img
                                     src="/new-web/assets/leadership/new/l-3-mob.png" /></a>
                         </div>
                         {{-- <div class="col-lg-12">
