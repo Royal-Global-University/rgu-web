@@ -42,6 +42,7 @@ fbq('track', 'Lead');
 </div>
 @include('frontend.components.2026.modals')
 </div>
+@stack('page-data')
 <script type="text/javascript">
 var npf_d = 'https://admissions.rgu.ac';
 var npf_c = '5076';

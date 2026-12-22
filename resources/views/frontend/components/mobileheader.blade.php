@@ -254,7 +254,7 @@
     <div class="navbar">
         <button class="menu-toggle"><i class="fas fa-bars"></i></button>
         <div class="logo">
-            <a href="/"><img style="height: 70px;" src="mobile-assets/index/logo-dark.png" alt="Logo"></a>
+            <a href="/"><img style="height: 70px;" src="/mobile-assets/logo/logo.png" alt="Logo"></a>
         </div>
         <div style="background-color: #27467A; color: #fff; border-radius: 8px;" class="call-icon p-2"><a
                 href="tel:+917879998811"><i class="fas fa-phone-alt"></i></a></div>
@@ -264,7 +264,7 @@
 
     <nav class="menu">
         <div class="d-flex align-items-center">
-            <img style="width: 200px;" src="mobile-assets/index/logo-dark.png" alt="">
+            <img style="width: 200px;" src="/mobile-assets/logo/logo.png" alt="">
             <button class="close-menu"><i class="fas fa-times"></i></button>
         </div>
 

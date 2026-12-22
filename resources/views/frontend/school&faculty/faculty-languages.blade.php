@@ -112,6 +112,17 @@
                         <div class="col-lg-3 col-md-6 mb-4">
                             <div class="card">
                                 <div class="card-image">
+                                    <img src="/mobile-assets/updated-faculty-img/madhumita2.jpeg" alt="Profile image">
+                                </div>
+                                <h3 class="card-name">Prof. Madhumita Barbora</h3>
+                                <p class="card-designation">Professor and Dean, RSL</p>
+                                {{-- <a href="/Dr-Nandana-Dutta" class="profile-link">View Profile</a> --}}
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                                <div class="card-image">
                                     <img src="/mobile-assets/updated-faculty-img/Nandana.jpeg" alt="Profile image">
                                 </div>
                                 <h3 class="card-name">Prof. (Dr.) Nandana Dutta</h3>

@@ -198,9 +198,9 @@ Route::get('/leadership-chairperson-academics', function () {
     return view('frontend/discoverRGU/leadership_alak-kumar-buragohain');
 })->name('leadership-chairperson-academics');
 
-Route::get('/leadership-vicechancellor', function () {
-    return view('frontend/discoverRGU/leadership-ysrmurthy');
-})->name('leadership-vicechancellor');
+Route::get('/leadership-vice-chancellor', function () {
+    return view('frontend/discoverRGU/leadership-Prof-Kandarpa-Das');
+})->name('leadership-vice-chancellor');
 
 Route::get('/leadership-dean-academic', function () {
     return view('frontend/discoverRGU/leadership-ankur-ganguly');
