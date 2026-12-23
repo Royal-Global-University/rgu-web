@@ -106,6 +106,21 @@
 
                 <!-- regular faculty  -->
                 <div class="row justify-content-center text-center">
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <img src="/mobile-assets/updated-faculty-img/bidyut-Kumar.jpeg"
+                                    alt="Profile image of Prof. Nikhil Kumar Chrungoo">
+                            </div>
+                            <h3 class="card-name">Prof. Bidyut Kumar Sarmah</h3>
+                            <p class="card-designation">
+                                Pro Vice-Chancellor (Research), Dean, RSAF
+                            </p>
+                            <!-- <a href="" class="profile-link">View Profile</a> -->
+                        </div>
+                    </div>
+
                     <div class="col-lg-3 col-md-6 mb-4">
                         <div class="card">
                             <div class="card-image">
@@ -114,8 +129,7 @@
                             </div>
                             <h3 class="card-name">Prof. (Dr.) N.K.Chrungoo</h3>
                             <p class="card-designation">
-                                Professor & Dean, Royal School of Life Sciences (RSLSC) & i/c Dean Royal School of
-                                Agriculture
+                                Professor & Dean, Royal School of Life Sciences (RSLSC)
                             </p>
                             <!-- <a href="" class="profile-link">View Profile</a> -->
                         </div>
