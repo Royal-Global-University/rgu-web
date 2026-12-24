@@ -30,6 +30,10 @@
                                 <a href="/leadership-vice-chancellor"><img
                                         src="/new-web/assets/leadership/new/l-3-web.png" /></a>
                             </div>
+                            <div class="col-lg-12 pb-5">
+                                <a href="/leadership-vice-chancellor"><img
+                                        src="/new-web/assets/ads/dec/mob-leadership.png" /></a>
+                            </div>
                             {{--
                             <hr>
                             <div class="col-lg-12">
@@ -69,6 +73,10 @@
                         <div class="col-lg-12">
                             <a href="/leadership-vice-chancellor"><img
                                     src="/new-web/assets/leadership/new/l-3-mob.png" /></a>
+                        </div>
+                        <div class="col-lg-12">
+                            <a href="/leadership-vice-chancellor"><img
+                                    src="/new-web/assets/ads/dec/web-leadership.png" /></a>
                         </div>
                         {{-- <div class="col-lg-12">
                             <a href="leadership-ankur-pansari"><img
