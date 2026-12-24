@@ -112,7 +112,7 @@
                     <div class="col-lg-3 col-md-6 mb-4">
                         <div class="card">
                             <div class="card-image">
-                                <img src="/mobile-assets/updated-faculty-img/Indrajit.jpeg" alt="Profile image ">
+                                <img src="/mobile-assets/updated-faculty-img/indrajit-dutta-new.jpeg" alt="Profile image ">
                             </div>
                             <h3 class="card-name">Dr. Indrajit Dutta</h3>
                             <p class="card-designation">Dean In-charge,Associate Professor, Associate Dean, Academic Affairs & HOD, RSTTM
