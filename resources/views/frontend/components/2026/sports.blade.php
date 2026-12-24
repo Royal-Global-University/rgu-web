@@ -1,3 +1,109 @@
+@php
+    $athletes = [
+        [
+            'name' => 'Ankita Bhakat',
+            'sport' => 'Archer',
+            'course' => 'Pursuing B.Com',
+            'achievements' => [
+                'Gold Medalist, Asian Games 2026',
+            ],
+            'image' => '/2026/assets/athletes/ankita-bhakat.webp',
+            'focus' => '50%',
+        ],
+        [
+            'name' => 'Hima Das',
+            'sport' => 'Athlete',
+            'course' => 'Pursuing MBA',
+            'achievements' => [
+                'Gold Medalist, World U20 Championship',
+                'Gold Medalist, Asian Games 2018',
+            ],
+            'image' => '/2026/assets/athletes/hima-das.webp',
+            'focus' => '60%',
+        ],
+        [
+            'name' => 'Riyan Parag',
+            'sport' => 'Cricketer',
+            'course' => 'Alumni MBA',
+            'achievements' => [
+                'Winner, U-19 World Cup 2018',
+                'Member, Team India & Rajasthan Royals',
+            ],
+            'image' => '/2026/assets/athletes/riyan-parag.webp',
+            'focus' => '40%',
+        ],
+        [
+            'name' => 'Jayanta Talukdar',
+            'sport' => 'Archer',
+            'course' => 'Pursuing MBA',
+            'achievements' => [
+                'Arjuna Award in Archery',
+                'Bronze Medalist, Asian Games 2006',
+            ],
+            'image' => '/2026/assets/athletes/jayanta-talukdar.webp',
+            'focus' => '57%',
+        ],
+        [
+            'name' => 'Shivangi Sarma',
+            'sport' => 'Swimmer',
+            'course' => 'Pursuing MA Sociology',
+            'achievements' => [
+                'Gold Medalist, Khelo India Youth Games',
+                'Gold Medalist, South Asian Games',
+            ],
+            'image' => '/2026/assets/athletes/shivangi-sarma.webp',
+            'focus' => '42%',
+        ],
+        [
+            'name' => 'Ashmita Chaliha',
+            'sport' => 'Badminton Player',
+            'course' => 'Pursuing BA Sociology',
+            'achievements' => [
+                'Gold Medalist, Asian Badminton Team Championship',
+            ],
+            'image' => '/2026/assets/athletes/ashmita-chaliha.webp',
+            'focus' => '64%',
+        ],
+        [
+            'name' => 'Nayanmoni Saikia',
+            'sport' => 'Lawn Bowler',
+            'course' => 'Pursuing BA Psychology',
+            'achievements' => [
+                'Arjuna Awardee',
+                'Gold Medalist, 2022 Commonwealth Games',
+            ],
+            'image' => '/2026/assets/athletes/nayanmoni-saikia.webp',
+            'focus' => '50%',
+        ],
+        [
+            'name' => 'Jintimani Kalita',
+            'sport' => 'Cricketer',
+            'course' => 'Pursuing BPES',
+            'achievements' => [
+                'Senior India women\'s cricket team',
+                'Member, Team India (Women\'s Team) & Gujarat Giants',
+            ],
+            'image' => '/2026/assets/athletes/jintimani-kalita.webp',
+            'focus' => '50%',
+        ],
+        [
+            'name' => 'Deepika Kumari',
+            'sport' => 'Archer',
+            'course' => 'Pursuing B.Com',
+            'achievements' => [
+                'Four-time Olympian',
+                'Two-time World Championships silver medallist',
+                'Awarded the Arjuna & the Padma Shri'
+            ],
+            'image' => '/2026/assets/graduates/deepika-kumari.webp',
+            'focus' => '42%',
+        ],
+    ];
+    $featuredAthlete = $athletes[0];
+@endphp
+@push('page-data')
+<script id="rgu-sports-data" type="application/json">@json($athletes)</script>
+@endpush
     <!-- = Sports -->
     <section id="sports" class="Sports_sports" aria-labelledby="sports-title">
 
@@ -8,38 +114,25 @@
         </div><p>Meet the RGU students competing at national and international level.</p>
       </header>
       <div class="Sports_layout">
-        <article class="Sports_profile" aria-live="polite"><span class="Photo_frame Photo_loading Sports_poster"><img src="/2026/assets/athletes/ankita-bhakat.webp" alt="" class="" style="object-position:50% 0" loading="lazy" decoding="async"/></span>
+        <article class="Sports_profile" aria-live="polite"><span class="Photo_frame Photo_loading Sports_poster"><img src="{{ $featuredAthlete['image'] }}" alt="" class="" style="object-position:50% 0" loading="lazy" decoding="async"/></span>
           <div class="Sports_copy">
-            <div><p class="Sports_sport">Archer<span> · <!-- -->B.Com</span></p>
-              <h3>Ankita Bhakat</h3><p class="Sports_course">Pursuing <!-- -->B.Com</p>
+            <div><p class="Sports_sport">{{ $featuredAthlete['sport'] }}<span> · <!-- -->{{ $featuredAthlete['course'] }}</span></p>
+              <h3>{{ $featuredAthlete['name'] }}</h3><p class="Sports_course">Pursuing <!-- -->{{ $featuredAthlete['course'] }}</p>
             </div>
             <ul>
-              <li>Gold Medalist, Asian Games 2026</li>
+@foreach ($featuredAthlete['achievements'] as $achievement)
+              <li>{{ $achievement }}</li>
+@endforeach
             </ul>
           </div>
         </article>
-        <div class="Sports_lineup"><button type="button" aria-label="Ankita Bhakat, Archer" aria-pressed="true"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/ankita-bhakat.webp" alt="" class="" style="object-position:50% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Hima Das, Athlete" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/hima-das.webp" alt="" class="" style="object-position:60% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Riyan Parag, Cricketer" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/riyan-parag.webp" alt="" class="" style="object-position:40% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Jayanta Talukdar, Archer" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/jayanta-talukdar.webp" alt="" class="" style="object-position:57% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Shivangi Sarma, Swimmer" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/shivangi-sarma.webp" alt="" class="" style="object-position:42% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Ashmita Chaliha, Badminton Player" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/ashmita-chaliha.webp" alt="" class="" style="object-position:64% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Nayanmoni Saikia, Lawn Bowler" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/nayanmoni-saikia.webp" alt="" class="" style="object-position:50% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Jintimani Kalita, Cricketer" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/athletes/jintimani-kalita.webp" alt="" class="" style="object-position:50% 25%" loading="lazy" decoding="async"/></span></button><button type="button" aria-label="Deepika Kumari, Archer" aria-pressed="false"><span class="Photo_frame Photo_loading Sports_strip"><img src="/2026/assets/graduates/deepika-kumari.webp" alt="" class="" style="object-position:42% 25%" loading="lazy" decoding="async"/></span></button>
+        <div class="Sports_lineup">@foreach ($athletes as $idx => $athlete)<button type="button" aria-label="{{ $athlete['name'] }}, {{ $athlete['sport'] }}" aria-pressed="{{ $idx === 0 ? 'true' : 'false' }}"><span class="Photo_frame Photo_loading Sports_strip"><img src="{{ $athlete['image'] }}" alt="" class="" style="object-position:{{ $athlete['focus'] }} 25%" loading="lazy" decoding="async"/></span></button>@endforeach
         </div>
         <ul class="Sports_list">
-          <li><button type="button" aria-pressed="true">Ankita Bhakat<small>Archer</small></button>
+@foreach ($athletes as $idx => $athlete)
+          <li><button type="button" aria-pressed="{{ $idx === 0 ? 'true' : 'false' }}">{{ $athlete['name'] }}<small>{{ $athlete['sport'] }}</small></button>
           </li>
-          <li><button type="button" aria-pressed="false">Hima Das<small>Athlete</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Riyan Parag<small>Cricketer</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Jayanta Talukdar<small>Archer</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Shivangi Sarma<small>Swimmer</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Ashmita Chaliha<small>Badminton Player</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Nayanmoni Saikia<small>Lawn Bowler</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Jintimani Kalita<small>Cricketer</small></button>
-          </li>
-          <li><button type="button" aria-pressed="false">Deepika Kumari<small>Archer</small></button>
-          </li>
+@endforeach
         </ul>
       </div>
     </section>
-
