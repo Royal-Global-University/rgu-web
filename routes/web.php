@@ -4596,6 +4596,10 @@ Route::get('/faculty-rse', function () {
     return view('frontend/school&faculty/faculty-rse');
 })->name('faculty-rse');
 
+Route::get('/faculty-education', function () {
+    return view('frontend/school&faculty/faculty-education');
+})->name('faculty-education');
+
 Route::get('/faculty-pallab-kumar-nath', function () {
     return view('frontend/facultyprofile/rsp/pallab-kumar-nath');
 })->name('faculty-pallab-kumar-nath');

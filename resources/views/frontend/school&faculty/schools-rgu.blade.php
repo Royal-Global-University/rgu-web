@@ -1083,13 +1083,13 @@
             {
                 id: "rse",
 
-                name: "Royal School of Education (RSE)",
+                name: "Royal School of Education (RSED)",
 
                 image: "/mobile-assets/itet/rse/dp.png",
 
                 departmentPage: "/royal-school-of-education",
 
-                facultyPage: "",
+                facultyPage: "/faculty-education",
 
                 departments: [
 

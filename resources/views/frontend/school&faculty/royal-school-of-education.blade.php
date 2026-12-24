@@ -33,7 +33,7 @@
 
                 <h2 style="font-size: 3rem;">
                     <span>Royal School of</span>
-                    Education (RSE)
+                    Education (RSED)
                 </h2>
 
             </div>
@@ -64,6 +64,15 @@
             <a href="#rgu-educationn-courses" class="rgu-educationn-floating-btn" aria-label="Courses">
 
                 <i class="fa fa-book"></i>
+
+            </a>
+
+
+            <!-- Infrastructure -->
+
+            <a href="#rgu-educationn-infrastructure" class="rgu-educationn-floating-btn" aria-label="Infrastructure">
+
+                <i class="fa fa-building"></i>
 
             </a>
 
@@ -126,7 +135,7 @@
                             </h2>
 
                             <p>
-                                Royal School of Education (RSE) offering the Integrated Teacher Education Programme (ITEP)
+                                Royal School of Education (RSED) offering the Integrated Teacher Education Programme (ITEP)
                                 aims to prepare competent, skilled, and professionally committed teachers for the
                                 future. The programme integrates undergraduate studies with professional teacher
                                 education, providing students with a strong foundation in both disciplinary knowledge
@@ -299,6 +308,10 @@
                                 Duration: 4 Years
                             </strong>
 
+                            <strong>
+                                Annual Intake: 50
+                            </strong>
+
                         </div>
 
                     </div>
@@ -340,6 +353,10 @@
 
                             <strong>
                                 Duration: 4 Years
+                            </strong>
+
+                            <strong>
+                                Annual Intake: 50
                             </strong>
 
                         </div>
@@ -384,6 +401,10 @@
                                 Duration: 4 Years
                             </strong>
 
+                            <strong>
+                                Annual Intake: 50
+                            </strong>
+
                         </div>
 
                     </div>
@@ -424,6 +445,10 @@
 
                             <strong>
                                 Duration: 4 Years
+                            </strong>
+
+                            <strong>
+                                Annual Intake: 50
                             </strong>
 
                         </div>
@@ -468,6 +493,10 @@
                                 Duration: 2 Years
                             </strong>
 
+                            <strong>
+                                Annual Intake: 100
+                            </strong>
+
                         </div>
 
                     </div>
@@ -510,6 +539,10 @@
                                 Duration: 2 Years
                             </strong>
 
+                            <strong>
+                                Annual Intake: 40
+                            </strong>
+
                         </div>
 
                     </div>
@@ -523,13 +556,142 @@
             </section>
 
 
-            <section class="rgu-educationn-courses-section pt-5" id="rgu-educationn-courses">
+            <!-- <section class="rgu-educationn-courses-section pt-5" id="rgu-educationn-courses">
                 <div class="rgu-educationn-container">
                      <a href="/assets/img/LOI.jpeg" target="_blank" style="font-size: 24px; padding: 18px;" class="rgu-educationn-details-btn rounded">
                                     Letter of Intent (LOI) received from NCTE
                                 </a>
                 </div>
+            </section> -->
+
+            <!-- =====================================================
+             Infrastructure
+             ===================================================== -->
+
+            <section class="rgu-educationn-infra-section pt-5 pb-5" id="rgu-educationn-infrastructure">
+
+                <div class="rgu-educationn-container">
+
+                    <div class="rgu-educationn-section-title">
+
+                        <h2>
+                            Our <span>Infrastructure</span>
+                        </h2>
+
+                    </div>
+
+                    <div class="rgu-educationn-infra-grid">
+
+                        <figure class="rgu-educationn-infra-card rgu-educationn-infra-wide">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/1.png"
+                                    alt="The Assam Royal Global University Academic Campus Building"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/4.jpeg"
+                                    alt="Modern Smart Lecture Hall"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/2.JPG"
+                                    alt="Student Recreation and Lounge Area"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/3.jpg"
+                                    alt="Collaborative Student Learning Space"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/5.JPG"
+                                    alt="Academic Block Corridor and Faculty Chambers"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/Physics.jpg"
+                                    alt="Physics Laboratory"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/chemistry.png"
+                                    alt="Chemistry Laboratory"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/class 1.png"
+                                    alt="Classroom Facility 1"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/class 2.png"
+                                    alt="Classroom Facility 2"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/class 3.png"
+                                    alt="Classroom Facility 3"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/library.png"
+                                    alt="Central Library"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/jyotimanch.jpg"
+                                    alt="Jyoti Manch Auditorium"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                        <figure class="rgu-educationn-infra-card">
+                            <div class="rgu-educationn-infra-media">
+                                <img src="/new-web/assets/school-img/school/field.png"
+                                    alt="University Sports Field"
+                                    loading="lazy" decoding="async">
+                            </div>
+                        </figure>
+
+                    </div>
+
+                </div>
+
             </section>
+
 
         </section>
 
@@ -1052,8 +1214,14 @@
 
                 align-items: center;
 
+                justify-content: space-between;
+
+                flex-wrap: wrap;
+
+                gap: 6px 16px;
+
                 padding:
-                    0 12px;
+                    8px 16px;
 
                 background:
                     #FFFFFF;
@@ -1074,6 +1242,185 @@
             .rgu-educationn-course-duration strong {
 
                 font-weight: 700;
+            }
+
+
+            /* =========================================================
+       INFRASTRUCTURE SECTION
+       ========================================================= */
+
+            .rgu-educationn-infra-section {
+
+                padding:
+                    15px 0 60px;
+            }
+
+
+            .rgu-educationn-infra-grid {
+
+                display: grid;
+
+                grid-template-columns: repeat(3, 1fr);
+
+                gap: 22px;
+            }
+
+
+            .rgu-educationn-infra-card {
+
+                margin: 0;
+
+                display: flex;
+
+                flex-direction: column;
+
+                background:
+                    var(--forestry-white);
+
+                border-top:
+                    3px solid var(--forestry-orange);
+
+                border-radius: 7px;
+
+                overflow: hidden;
+
+                box-shadow:
+                    0 7px 20px rgba(0, 0, 0, 0.08);
+
+                transition:
+                    transform 0.3s ease,
+                    box-shadow 0.3s ease;
+            }
+
+
+            .rgu-educationn-infra-card:hover {
+
+                transform: translateY(-4px);
+
+                box-shadow:
+                    0 14px 28px rgba(43, 77, 130, 0.14);
+            }
+
+
+            .rgu-educationn-infra-wide {
+
+                grid-column: span 2;
+            }
+
+
+            .rgu-educationn-infra-media {
+
+                width: 100%;
+
+                flex: 1;
+
+                min-height: 300px;
+
+                height: 300px;
+
+                overflow: hidden;
+
+                background: #eef2f7;
+            }
+
+
+            .rgu-educationn-infra-wide .rgu-educationn-infra-media {
+
+                min-height: 380px;
+
+                height: 380px;
+            }
+
+
+            .rgu-educationn-infra-wide .rgu-educationn-infra-media img {
+
+                object-position: center top;
+            }
+
+
+            .rgu-educationn-infra-media img {
+
+                width: 100%;
+
+                height: 100%;
+
+                object-fit: cover;
+
+                display: block;
+
+                transition: transform 0.45s ease;
+            }
+
+
+            .rgu-educationn-infra-card:hover .rgu-educationn-infra-media img {
+
+                transform: scale(1.04);
+            }
+
+
+            @media (max-width: 991px) {
+
+                .rgu-educationn-infra-grid {
+
+                    grid-template-columns: repeat(2, 1fr);
+
+                    gap: 16px;
+                }
+
+
+                .rgu-educationn-infra-wide {
+
+                    grid-column: span 2;
+                }
+
+
+                .rgu-educationn-infra-media {
+
+                    min-height: 250px;
+
+                    height: 250px;
+                }
+
+
+                .rgu-educationn-infra-wide .rgu-educationn-infra-media {
+
+                    min-height: 310px;
+
+                    height: 310px;
+                }
+            }
+
+
+            @media (max-width: 600px) {
+
+                .rgu-educationn-infra-grid {
+
+                    grid-template-columns: 1fr;
+
+                    gap: 14px;
+                }
+
+
+                .rgu-educationn-infra-wide {
+
+                    grid-column: span 1;
+                }
+
+
+                .rgu-educationn-infra-media {
+
+                    min-height: 220px;
+
+                    height: 220px;
+                }
+
+
+                .rgu-educationn-infra-wide .rgu-educationn-infra-media {
+
+                    min-height: 260px;
+
+                    height: 260px;
+                }
             }
 
 
