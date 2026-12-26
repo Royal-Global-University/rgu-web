@@ -1806,7 +1806,7 @@
                                         $val = $staff[$dk] ?? null;
                                         if ($val !== null) {
                                             $trimmed = strtolower(trim((string) $val));
-                                            if ($trimmed !== '' && !in_array($trimmed, ['n/a', 'na', '—', '-'], true)) {
+                                            if ($trimmed !== '' && !in_array($trimmed, ['no', 'n/a', 'na', '—', '-'], true)) {
                                                 $hasAdditionalDetails = true;
                                                 break;
                                             }
@@ -1906,7 +1906,7 @@
                 const s = String(val).trim();
                 if (!s) return false;
                 const low = s.toLowerCase();
-                return low !== 'n/a' && low !== 'na' && low !== '—' && low !== '-';
+                return low !== 'no' && low !== 'n/a' && low !== 'na' && low !== '—' && low !== '-';
             }
 
             function openModal(gIdx, sIdx) {
