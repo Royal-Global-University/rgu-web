@@ -62,7 +62,7 @@
                     'b_p_ed' => 'N/A',
                     'm_p_ed' => 'N/A',
                     'subject_of_teaching' => 'Geography',
-                    'phd_education_or_phd_subject' => 'Ph.D. in Design',
+                    'phd_education_or_phd_subject' => 'Ph.D. in Design & Engineering',
                     'ugc_net_or_equivalent' => 'No',
                     'teaching_experience_years' => '10 Years',
                     'teaching_experience_recognised_school_or_bed_college' => '6 Years',
