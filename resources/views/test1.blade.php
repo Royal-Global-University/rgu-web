@@ -8,7 +8,7 @@
 
     <section class="mobile">
 
-        <!-- Popup -->
+        <!-- Popup file -->
         <div id="popup-mob" class="popup-overlay">
             <a target="_blank" class="text-center"><img src="{{ asset('https://media.rgu.ac/ads/PHD.png') }}"
                     style="width: 400px; height: 400px;" class="popup-image" alt="Popup Image"></a>
