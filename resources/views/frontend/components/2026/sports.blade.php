@@ -117,7 +117,7 @@
         <article class="Sports_profile" aria-live="polite"><span class="Photo_frame Photo_loading Sports_poster"><img src="{{ $featuredAthlete['image'] }}" alt="" class="" style="object-position:50% 0" loading="lazy" decoding="async"/></span>
           <div class="Sports_copy">
             <div><p class="Sports_sport">{{ $featuredAthlete['sport'] }}<span> · <!-- -->{{ $featuredAthlete['course'] }}</span></p>
-              <h3>{{ $featuredAthlete['name'] }}</h3><p class="Sports_course"> <!-- -->{{ $featuredAthlete['course'] }}</p>
+              <h3>{{ $featuredAthlete['name'] }}</h3><p class="Sports_course">{{ $featuredAthlete['course'] }}</p>
             </div>
             <ul>
 @foreach ($featuredAthlete['achievements'] as $achievement)
