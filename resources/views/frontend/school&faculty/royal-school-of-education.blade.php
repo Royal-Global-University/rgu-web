@@ -580,8 +580,7 @@
 
                     </div>
 
-                    <div class="rgu-educationn-infra-grid">
-
+                    <div class="rgu-educationn-infra-group">
                         <figure class="rgu-educationn-infra-card rgu-educationn-infra-wide">
                             <div class="rgu-educationn-infra-media">
                                 <img src="/new-web/assets/school-img/1.png"
@@ -589,104 +588,88 @@
                                     loading="lazy" decoding="async">
                             </div>
                         </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/4.jpeg"
-                                    alt="Modern Smart Lecture Hall"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/2.JPG"
-                                    alt="Student Recreation and Lounge Area"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/3.jpg"
-                                    alt="Collaborative Student Learning Space"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/5.JPG"
-                                    alt="Academic Block Corridor and Faculty Chambers"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/Physics.jpg"
-                                    alt="Physics Laboratory"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/chemistry.png"
-                                    alt="Chemistry Laboratory"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/class 1.png"
-                                    alt="Classroom Facility 1"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/class 2.png"
-                                    alt="Classroom Facility 2"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/class 3.png"
-                                    alt="Classroom Facility 3"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/library.png"
-                                    alt="Central Library"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/jyotimanch.jpg"
-                                    alt="Jyoti Manch Auditorium"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
-                        <figure class="rgu-educationn-infra-card">
-                            <div class="rgu-educationn-infra-media">
-                                <img src="/new-web/assets/school-img/school/field.png"
-                                    alt="University Sports Field"
-                                    loading="lazy" decoding="async">
-                            </div>
-                        </figure>
-
                     </div>
+
+                    @php
+                        $infraGroups = [
+                            [
+                                'title' => 'Auditorium',
+                                'images' => [
+                                    '/new-web/assets/education/images/Auditorium/1.jpeg',
+                                    '/new-web/assets/education/images/Auditorium/2.jpeg',
+                                    '/new-web/assets/education/images/Auditorium/3.jpeg',
+                                ],
+                            ],
+                            [
+                                'title' => 'Classroom',
+                                'images' => [
+                                    '/new-web/assets/education/images/classroom/27caea5a-b4ed-48b0-bf41-e827d08d6cf4.JPG',
+                                    '/new-web/assets/education/images/classroom/36f10736-dde8-41f4-a8f6-f5b70cb74384.JPG',
+                                    '/new-web/assets/education/images/classroom/df353f96-4f19-417d-992f-20bab4b0b854.JPG',
+                                ],
+                            ],
+                            [
+                                'title' => 'Computer Lab',
+                                'images' => [
+                                    '/new-web/assets/education/images/computer lab/WhatsApp Image 2026-12-29 at 09.37.20.jpeg',
+                                    '/new-web/assets/education/images/computer lab/WhatsApp Image 2026-12-29 at 09.37.21.jpeg',
+                                    '/new-web/assets/education/images/computer lab/WhatsApp Image 2026-12-29 at 09.37.21 (1).jpeg',
+                                ],
+                            ],
+                            [
+                                'title' => 'Physics Lab',
+                                'images' => [
+                                    '/new-web/assets/education/images/physics/3b43c19e-319f-4fe1-bba1-afe5c14ef3c4.JPG',
+                                    '/new-web/assets/education/images/physics/a92758fe-8121-49f3-8808-23591485527f.JPG',
+                                    '/new-web/assets/education/images/physics/cea7847d-62c4-4178-ab2e-fdb8b1a2e2e5.JPG',
+                                ],
+                            ],
+                            [
+                                'title' => 'Chemistry Lab',
+                                'images' => [
+                                    '/new-web/assets/education/images/chemistry/1d7088c3-8cd8-4f8a-aca2-625130f0701c.JPG',
+                                    '/new-web/assets/education/images/chemistry/98dd605d-15c8-4287-9bb7-a5feda5050f9.JPG',
+                                    '/new-web/assets/education/images/chemistry/cb0e5232-a31c-4112-888a-26d98c4b4791.JPG',
+                                ],
+                            ],
+                            [
+                                'title' => 'Faculty Lounge',
+                                'images' => [
+                                    '/new-web/assets/education/images/Faculty launge/2 (1).jpeg',
+                                    '/new-web/assets/education/images/Faculty launge/3.jpg',
+                                    '/new-web/assets/education/images/Faculty launge/5.jpeg',
+                                ],
+                            ],
+                            [
+                                'title' => 'Royal Garden',
+                                'images' => [
+                                    '/new-web/assets/education/images/Royal garden/1.JPG',
+                                    '/new-web/assets/education/images/Royal garden/2.png',
+                                    '/new-web/assets/education/images/Royal garden/3.JPG',
+                                ],
+                            ],
+                        ];
+                    @endphp
+
+                    @foreach ($infraGroups as $infraGroup)
+                        <div class="rgu-educationn-infra-group">
+                            <div class="rgu-educationn-infra-group-head">
+                                <h3>{{ $infraGroup['title'] }}</h3>
+                            </div>
+
+                            <div class="rgu-educationn-infra-grid">
+                                @foreach ($infraGroup['images'] as $imgIdx => $imgSrc)
+                                    <figure class="rgu-educationn-infra-card">
+                                        <div class="rgu-educationn-infra-media">
+                                            <img src="{{ $imgSrc }}"
+                                                alt="{{ $infraGroup['title'] }} {{ $imgIdx + 1 }}"
+                                                loading="lazy" decoding="async">
+                                        </div>
+                                    </figure>
+                                @endforeach
+                            </div>
+                        </div>
+                    @endforeach
 
                 </div>
 
@@ -1253,6 +1236,64 @@
 
                 padding:
                     15px 0 60px;
+            }
+
+
+            .rgu-educationn-infra-group {
+
+                margin-bottom: 38px;
+            }
+
+
+            .rgu-educationn-infra-group:last-child {
+
+                margin-bottom: 0;
+            }
+
+
+            .rgu-educationn-infra-group-head {
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 12px;
+
+                margin-bottom: 18px;
+
+                padding-bottom: 10px;
+
+                border-bottom: 2px solid rgba(43, 77, 130, 0.14);
+            }
+
+
+            .rgu-educationn-infra-group-head::before {
+
+                content: "";
+
+                width: 5px;
+
+                height: 24px;
+
+                border-radius: 3px;
+
+                background: var(--forestry-orange);
+
+                flex-shrink: 0;
+            }
+
+
+            .rgu-educationn-infra-group-head h3 {
+
+                margin: 0;
+
+                color: var(--forestry-blue);
+
+                font-size: 24px;
+
+                font-weight: 700;
+
+                line-height: 1.25;
             }
 
 
